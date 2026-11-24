@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://axiome-cours.fr/sitemap.xml
+Sitemap: https://www.axiome-cours.fr/sitemap.xml

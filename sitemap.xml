@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://axiome-cours.fr/</loc><lastmod>2026-11-24</lastmod><priority>1.0</priority></url>
-  <url><loc>https://axiome-cours.fr/contact.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://axiome-cours.fr/partenaires.html</loc><priority>0.3</priority></url>
-  <url><loc>https://axiome-cours.fr/mentions_legales.html</loc><priority>0.1</priority></url>
-  <url><loc>https://axiome-cours.fr/politique_confidentialite.html</loc><priority>0.1</priority></url>
-  <url><loc>https://axiome-cours.fr/cgu.html</loc><priority>0.1</priority></url>
+  <url><loc>https://www.axiome-cours.fr/</loc><lastmod>2026-11-24</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.axiome-cours.fr/contact.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.axiome-cours.fr/partenaires.html</loc><priority>0.3</priority></url>
+  <url><loc>https://www.axiome-cours.fr/mentions_legales.html</loc><priority>0.1</priority></url>
+  <url><loc>https://www.axiome-cours.fr/politique_confidentialite.html</loc><priority>0.1</priority></url>
+  <url><loc>https://www.axiome-cours.fr/cgu.html</loc><priority>0.1</priority></url>
 </urlset>
