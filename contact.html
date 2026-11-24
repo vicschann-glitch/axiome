@@ -3,68 +3,167 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Réserver un cours | Axiome</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <title>Demander un cours de maths ou physique | Axiome Strasbourg</title>
+    <meta name="description" content="Demandez un cours particulier de maths ou de physique à domicile (Strasbourg, Kochersberg, Brumath, Jura) ou en visio. Réponse sous 24 h. 50 % pris en charge immédiatement grâce à l'avance immédiate.">
+    <link rel="canonical" href="https://axiome-cours.fr/contact.html">
+    <meta property="og:title" content="Demander un cours | Axiome">
+    <meta property="og:description" content="Cours particuliers de maths et physique à Strasbourg ou en visio. Réponse sous 24 h.">
+    <meta property="og:image" content="https://axiome-cours.fr/image/og-image.jpg">
+    <meta property="og:url" content="https://axiome-cours.fr/contact.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="image/favicon-32.png">
+    <link rel="apple-touch-icon" href="image/apple-touch-icon.png">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Poppins', sans-serif; background-color: #f8fafc; color: #333; padding: 20px; }
-        .container { max-width: 600px; margin: 0 auto; background: white; padding: 40px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
-        h1 { color: #0f172a; text-align: center; }
-        label { font-weight: 600; color: #475569; font-size: 0.9rem; }
-        input, textarea, select { width: 100%; padding: 12px; margin-top: 5px; margin-bottom: 20px; border: 1px solid #cbd5e1; border-radius: 4px; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
-        button { background-color: #0f172a; color: white; padding: 15px; width: 100%; border: none; border-radius: 8px; font-weight: bold; font-size: 1.1rem; cursor: pointer; transition: background-color 0.3s; }
-        button:hover { background-color: #1d4ed8; }
-        .back-btn { text-decoration: none; color: #0284c7; font-weight: 600; display: inline-block; margin-bottom: 20px; }
+        :root { --nuit: #0f172a; --bleu: #2563eb; --bleu-fonce: #1d4ed8; --gris: #64748b; --bord: #cbd5e1; --whatsapp: #25d366; }
+        *, *::before, *::after { box-sizing: border-box; }
+        body { font-family: 'Poppins', system-ui, sans-serif; background: #f1f5f9; color: #334155; margin: 0; line-height: 1.6; }
+        header { background: var(--nuit); height: 64px; display: flex; align-items: center; justify-content: center; }
+        header a { color: #fff; font-size: 24px; font-weight: 800; letter-spacing: 4px; text-decoration: none; }
+        .wrap { max-width: 980px; margin: 40px auto; padding: 0 20px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 28px; align-items: start; }
+        .card { background: #fff; border-radius: 16px; padding: 36px; box-shadow: 0 10px 30px rgba(15,23,42,.06); }
+        .back { color: #0284c7; font-weight: 600; text-decoration: none; display: inline-block; margin-bottom: 12px; }
+        h1 { color: var(--nuit); font-size: 1.9rem; margin: 0 0 6px; line-height: 1.2; }
+        .lead { color: var(--gris); margin: 0 0 28px; }
+        label, legend { display: block; font-weight: 600; color: var(--nuit); font-size: .92rem; margin-bottom: 6px; }
+        .opt { font-weight: 400; color: var(--gris); }
+        input[type=text], input[type=email], input[type=tel], select, textarea {
+            width: 100%; padding: 12px 14px; margin-bottom: 18px; border: 1px solid var(--bord); border-radius: 8px;
+            font: inherit; font-size: 1rem; background: #fff;
+        }
+        input:focus, select:focus, textarea:focus { outline: none; border-color: var(--bleu); box-shadow: 0 0 0 3px rgba(37,99,235,.15); }
+        .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        fieldset { border: 0; padding: 0; margin: 0 0 22px; }
+        .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+        .chips label { font-weight: 500; font-size: .9rem; color: #334155; display: flex; align-items: center; gap: 8px; border: 1px solid var(--bord); border-radius: 999px; padding: 8px 14px; cursor: pointer; margin: 0; }
+        .chips input { accent-color: var(--bleu); margin: 0; }
+        .chips label:has(input:checked) { border-color: var(--bleu); background: #eff6ff; }
+        button { background: var(--bleu); color: #fff; padding: 16px; width: 100%; border: 0; border-radius: 10px; font: inherit; font-weight: 600; font-size: 1.08rem; cursor: pointer; transition: background .2s; }
+        button:hover { background: var(--bleu-fonce); }
+        .rgpd { font-size: .8rem; color: var(--gris); margin: 14px 0 0; }
+        .rgpd a { color: inherit; }
+        aside h2 { font-size: 1.15rem; color: var(--nuit); margin: 0 0 14px; }
+        aside ul { list-style: none; padding: 0; margin: 0 0 22px; }
+        aside li { padding: 6px 0 6px 26px; position: relative; font-size: .95rem; }
+        aside li::before { content: "✓"; position: absolute; left: 0; color: #16a34a; font-weight: 800; }
+        .price { background: #ecfdf5; color: #065f46; border-radius: 12px; padding: 16px; margin-bottom: 22px; font-size: .95rem; }
+        .price strong { font-size: 1.4rem; color: var(--nuit); }
+        .direct a { display: block; text-decoration: none; border: 1px solid var(--bord); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; color: var(--nuit); font-weight: 600; }
+        .direct a:hover { border-color: var(--bleu); }
+        .direct span { display: block; font-weight: 400; font-size: .82rem; color: var(--gris); }
+        .direct .wa { background: var(--whatsapp); border-color: var(--whatsapp); color: #06301a; text-align: center; }
+        @media (max-width: 820px) {
+            .wrap { grid-template-columns: 1fr; margin: 24px auto; }
+            .card { padding: 26px 20px; }
+            .row { grid-template-columns: 1fr; gap: 0; }
+        }
     </style>
 </head>
 <body>
-    <div class="container">
-        <a href="index.html" class="back-btn">← Retour à l'accueil</a>
-        <h1>Demande de réservation</h1>
-        
-        <!-- REMPLACE LE LIEN ACTION CI-DESSOUS PAR TON LIEN FORMSPREE -->
-        <form action="https://formspree.io/f/mljerpdo" method="POST">
-            <label>Nom et Prénom</label>
-            <input type="text" name="Nom" required>
+    <header><a href="index.html" aria-label="Axiome, accueil">AXIOME</a></header>
 
-            <label>Email</label>
-            <input type="email" name="Email" required>
+    <main class="wrap">
+        <div class="card">
+            <a href="index.html" class="back">← Retour à l'accueil</a>
+            <h1>Demander un cours</h1>
+            <p class="lead">Deux minutes suffisent. Nous vous recontactons sous 24 h pour faire le point et fixer un premier créneau.</p>
 
-            <label>Téléphone</label>
-            <input type="tel" name="Téléphone" required>
+            <form action="https://formspree.io/f/mljerpdo" method="POST">
+                <input type="hidden" name="_subject" value="Nouvelle demande de cours – axiome-cours.fr">
 
-            <label>Classe de l'élève</label>
-            <input type="text" name="Classe" required>
+                <div class="row">
+                    <div>
+                        <label for="nom">Nom et prénom du parent</label>
+                        <input type="text" id="nom" name="Nom" autocomplete="name" required>
+                    </div>
+                    <div>
+                        <label for="tel">Téléphone</label>
+                        <input type="tel" id="tel" name="Téléphone" autocomplete="tel" required>
+                    </div>
+                </div>
 
-            <label>Matière et objectifs (Maths, Physique, Lacunes...)</label>
-            <textarea name="Objectifs" rows="4" required></textarea>
-            <label>Disponibilités préférées (Plusieurs choix possibles)</label>
-            <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 10px; margin-bottom: 25px;">
-                <label style="font-weight: 400; font-size: 0.95rem; display: flex; align-items: center; gap: 5px; color: #333;">
-                    <input type="checkbox" name="Disponibilités" value="Lundi-Mardi--Mercredi-Jeudi-Vendredi (Dès 17h)" style="width: auto; margin: 0;">
-                    Semaine (Dès 17h)
-                </label>
-                <label style="font-weight: 400; font-size: 0.95rem; display: flex; align-items: center; gap: 5px; color: #333;">
-                    <input type="checkbox" name="Disponibilités" value="Samedi matin" style="width: auto; margin: 0;">
-                    Samedi matin
-                </label>
-                <label style="font-weight: 400; font-size: 0.95rem; display: flex; align-items: center; gap: 5px; color: #333;">
-                    <input type="checkbox" name="Disponibilités" value="Samedi après-midi" style="width: auto; margin: 0;">
-                    Samedi après-midi
-                </label>
-                <label style="font-weight: 400; font-size: 0.95rem; display: flex; align-items: center; gap: 5px; color: #333;">
-                    <input type="checkbox" name="Disponibilités" value="Dimanche matin" style="width: auto; margin: 0;">
-                    Dimanche matin
-                </label>
-                <label style="font-weight: 400; font-size: 0.95rem; display: flex; align-items: center; gap: 5px; color: #333;">
-                    <input type="checkbox" name="Disponibilités" value="Dimanche après-midi" style="width: auto; margin: 0;">
-                    Dimanche après-midi
-                </label>
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+
+                <div class="row">
+                    <div>
+                        <label for="classe">Classe de l'élève</label>
+                        <select id="classe" name="Classe" required>
+                            <option value="">Choisir…</option>
+                            <option>6e</option><option>5e</option><option>4e</option><option>3e (Brevet)</option>
+                            <option>Seconde</option><option>Première</option><option>Terminale</option><option>Autre</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="formule">Formule souhaitée</label>
+                        <select id="formule" name="Formule">
+                            <option value="individuel">Cours individuel</option>
+                            <option value="classe-visio">Classe visio</option>
+                            <option value="stage">Stage intensif (vacances)</option>
+                            <option value="ne-sait-pas">Je ne sais pas encore</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div>
+                        <label for="lieu">Lieu des cours</label>
+                        <select id="lieu" name="Lieu">
+                            <option>À domicile</option>
+                            <option>En visio</option>
+                            <option>Peu importe</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="ville">Ville <span class="opt">(pour les cours à domicile)</span></label>
+                        <input type="text" id="ville" name="Ville" autocomplete="address-level2" placeholder="ex. Strasbourg, Brumath, Lons-le-Saunier…">
+                    </div>
+                </div>
+
+                <label for="objectifs">Matière et objectifs</label>
+                <textarea id="objectifs" name="Objectifs" rows="4" required placeholder="ex. Maths, difficultés sur les fonctions, préparer le Bac…"></textarea>
+
+                <fieldset>
+                    <legend>Disponibilités <span class="opt">(plusieurs choix possibles)</span></legend>
+                    <div class="chips">
+                        <label><input type="checkbox" name="Disponibilités[]" value="Semaine dès 17h"> Semaine dès 17 h</label>
+                        <label><input type="checkbox" name="Disponibilités[]" value="Samedi matin"> Samedi matin</label>
+                        <label><input type="checkbox" name="Disponibilités[]" value="Samedi après-midi"> Samedi après-midi</label>
+                        <label><input type="checkbox" name="Disponibilités[]" value="Dimanche matin"> Dimanche matin</label>
+                        <label><input type="checkbox" name="Disponibilités[]" value="Dimanche après-midi"> Dimanche après-midi</label>
+                    </div>
+                </fieldset>
+
+                <input type="hidden" name="_next" value="https://axiome-cours.fr">
+                <button type="submit">Envoyer la demande</button>
+                <p class="rgpd">Vos coordonnées servent uniquement à vous recontacter au sujet des cours. Voir notre <a href="politique_confidentialite.html">politique de confidentialité</a>.</p>
+            </form>
+        </div>
+
+        <aside class="card">
+            <h2>Ce qui vous attend</h2>
+            <div class="price">Cours à domicile : <strong>20 €/h</strong> au lieu de 40 €, grâce à l'avance immédiate du crédit d'impôt.</div>
+            <ul>
+                <li>Un appel pour comprendre les besoins de votre enfant</li>
+                <li>Un premier créneau rapidement</li>
+                <li>Sans engagement</li>
+            </ul>
+            <h2>Plutôt en direct ?</h2>
+            <div class="direct">
+                <a class="wa" href="https://wa.me/33768360422?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20les%20cours%20Axiome." target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+                <a href="tel:+33768360422"><span>Victor</span>07 68 36 04 22</a>
+                <a href="tel:+33695884818"><span>Nathan</span>06 95 88 48 18</a>
+                <a href="mailto:contact@axiome-cours.fr"><span>E-mail</span>contact@axiome-cours.fr</a>
             </div>
+        </aside>
+    </main>
 
-            <input type="hidden" name="_next" value="https://axiome-cours.fr">
-
-            <button type="submit">Envoyer la demande</button>
-        </form>
-    </div>
+    <script>
+        // Pré-sélectionne la formule cliquée sur la page d'accueil (contact.html?formule=...)
+        const f = new URLSearchParams(location.search).get('formule');
+        if (f) { const s = document.getElementById('formule'); if ([...s.options].some(o => o.value === f)) s.value = f; }
+    </script>
 </body>
 </html>

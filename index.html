@@ -3,1075 +3,787 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Axiome | Cours particuliers Maths & Physique</title>
-    <meta name="description" content="Soutien scolaire et cours particuliers en mathématiques et physique dispensés par des étudiants ingénieurs.">
-    <meta name="keywords" content="cours particuliers, soutien scolaire, mathématiques, physique, Axiome, ingénieur, Strasbourg, Truchtersheim, Alsace, Besançon, Lons-le-Saunier, Jura, sciences, professeur à domicile">
-    <link rel="icon" type="image/png" href="image/petit_logo.png">
-    
-    <!-- Importation de la police Poppins (Manquante jusqu'à présent !) -->
+    <title>Cours particuliers maths & physique à domicile à Strasbourg | Axiome</title>
+    <meta name="description" content="Cours particuliers de maths et physique à domicile à Strasbourg, Brumath, dans le Kochersberg et le Jura, ou en visio. Collège, lycée, Brevet et Bac avec des étudiants ingénieurs. 50 % pris en charge immédiatement grâce à l'avance immédiate.">
+    <link rel="canonical" href="https://axiome-cours.fr/">
+
+    <!-- Aperçu lors d'un partage (WhatsApp, Facebook, SMS...) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Axiome">
+    <meta property="og:title" content="Axiome – Cours particuliers de maths et physique à Strasbourg">
+    <meta property="og:description" content="Collège, lycée, Brevet, Bac. Des étudiants ingénieurs qui enseignent la méthode. 50 % pris en charge immédiatement, sans avance de frais.">
+    <meta property="og:url" content="https://axiome-cours.fr/">
+    <meta property="og:image" content="https://axiome-cours.fr/image/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="image/favicon-32.png">
+    <link rel="apple-touch-icon" href="image/apple-touch-icon.png">
+    <meta name="theme-color" content="#0f172a">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Données structurées : aident Google (et les IA) à comprendre qui vous êtes et où vous intervenez -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["LocalBusiness", "EducationalOrganization"],
+      "@id": "https://axiome-cours.fr/#axiome",
+      "name": "Axiome",
+      "description": "Cours particuliers de mathématiques et de physique-chimie à domicile et en visio, du collège au lycée (Brevet, Bac), par des étudiants ingénieurs.",
+      "url": "https://axiome-cours.fr/",
+      "logo": "https://axiome-cours.fr/image/logo-512.png",
+      "image": "https://axiome-cours.fr/image/og-image.jpg",
+      "email": "contact@axiome-cours.fr",
+      "telephone": "+33768360422",
+      "priceRange": "20 € – 40 € / h",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Strasbourg",
+        "postalCode": "67000",
+        "addressRegion": "Grand Est",
+        "addressCountry": "FR"
+      },
+      "areaServed": [
+        {"@type": "City", "name": "Strasbourg"},
+        {"@type": "AdministrativeArea", "name": "Eurométropole de Strasbourg"},
+        {"@type": "AdministrativeArea", "name": "Kochersberg"},
+        {"@type": "City", "name": "Truchtersheim"},
+        {"@type": "City", "name": "Berstett"},
+        {"@type": "City", "name": "Brumath"},
+        {"@type": "AdministrativeArea", "name": "Jura"},
+        {"@type": "City", "name": "Lons-le-Saunier"},
+        {"@type": "City", "name": "Besançon"},
+        {"@type": "Country", "name": "France"}
+      ],
+      "knowsAbout": ["Mathématiques", "Physique-chimie", "Brevet des collèges", "Baccalauréat", "Spécialité mathématiques", "Méthodologie"],
+      "makesOffer": [
+        {"@type": "Offer", "name": "Cours particulier à domicile", "price": "40", "priceCurrency": "EUR", "description": "40 €/h, soit 20 €/h restant à charge grâce à l'avance immédiate du crédit d'impôt"},
+        {"@type": "Offer", "name": "Cours particulier en visio", "price": "20", "priceCurrency": "EUR"},
+        {"@type": "Offer", "name": "Classes visio (6 élèves max.)", "price": "135", "priceCurrency": "EUR", "description": "Abonnement mensuel, 2 h de cours par semaine"}
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Comment fonctionne l'avance immédiate du crédit d'impôt ?",
+         "acceptedAnswer": {"@type": "Answer", "text": "L'État vous verse tout de suite votre crédit d'impôt de 50 % : vous ne payez que la moitié du cours, sans avancer les frais ni attendre votre déclaration d'impôts. Nous vous inscrivons auprès de l'Urssaf, vous activez votre compte une seule fois, puis vous validez chaque mois la demande de paiement en ligne."}},
+        {"@type": "Question", "name": "Quels niveaux et quelles matières enseignez-vous ?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Les mathématiques et la physique-chimie, du collège à la Terminale : préparation du Brevet, du Bac, spécialité maths et physique-chimie, remise à niveau ou approfondissement."}},
+        {"@type": "Question", "name": "Dans quelles villes donnez-vous des cours à domicile ?",
+         "acceptedAnswer": {"@type": "Answer", "text": "En Alsace : à Strasbourg, dans l'Eurométropole, dans le Kochersberg (Truchtersheim, Berstett…) et autour de Brumath. En Franche-Comté : dans le Jura (Lons-le-Saunier et alentours) et à Besançon. Les cours en visio sont possibles partout en France."}},
+        {"@type": "Question", "name": "Y a-t-il un engagement ?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Non pour les cours individuels : ponctuels ou réguliers, vous choisissez. Pour les classes visio, une formule mensuelle sans engagement existe aussi."}},
+        {"@type": "Question", "name": "Comment se passe le premier contact ?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Vous nous écrivez par le formulaire, par WhatsApp ou par téléphone. Nous vous rappelons pour faire le point sur les besoins de votre enfant et fixer un premier créneau."}}
+      ]
+    }
+    </script>
 
     <style>
         /* ==========================================================================
-           0. RÉGLAGES GLOBAUX & TYPOGRAPHIE
+           0. VARIABLES & BASE
            ========================================================================== */
-        html {
-            scroll-behavior: smooth; 
-            scroll-padding-top: 70px; 
+        :root {
+            --nuit: #0f172a;
+            --nuit-2: #1e293b;
+            --nuit-3: #0b1120;
+            --ciel: #38bdf8;
+            --bleu: #2563eb;
+            --bleu-fonce: #1d4ed8;
+            --texte: #334155;
+            --gris: #64748b;
+            --clair: #f8fafc;
+            --bord: #e2e8f0;
+            --vert: #16a34a;
+            --whatsapp: #25d366;
+            --rayon: 16px;
         }
-
+        *, *::before, *::after { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 80px; }
         body {
-            font-family: 'Poppins', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 0;
-            color: #333;
-            line-height: 1.6;
+            font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            margin: 0; color: var(--texte); line-height: 1.6; background: #fff;
+            -webkit-font-smoothing: antialiased;
         }
+        img { max-width: 100%; display: block; }
+        a { color: inherit; }
+        h1, h2, h3 { color: var(--nuit); line-height: 1.2; margin: 0 0 .5em; }
+        h2 { font-size: clamp(1.8rem, 3.5vw, 2.5rem); text-align: center; }
+        .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+        section { padding: 96px 0; }
+        .section-intro { text-align: center; color: var(--gris); font-size: 1.1rem; max-width: 680px; margin: 0 auto 56px; }
+        .eyebrow { display: block; text-align: center; color: var(--bleu); font-weight: 600; font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 10px; }
+        .skip-link { position: absolute; left: -9999px; }
+        .skip-link:focus { left: 16px; top: 16px; z-index: 2000; background: #fff; padding: 8px 14px; border-radius: 8px; }
+        :focus-visible { outline: 3px solid var(--ciel); outline-offset: 3px; }
+
+        /* Boutons */
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+            padding: 15px 28px; border-radius: 10px; font-weight: 600; font-size: 1.05rem;
+            text-decoration: none; transition: transform .2s, background-color .2s, box-shadow .2s;
+            border: 2px solid transparent; cursor: pointer;
+        }
+        .btn:hover { transform: translateY(-2px); }
+        .btn-primary { background: var(--bleu); color: #fff; box-shadow: 0 8px 20px rgba(37,99,235,.3); }
+        .btn-primary:hover { background: var(--bleu-fonce); }
+        .btn-whatsapp { background: var(--whatsapp); color: #06301a; }
+        .btn-whatsapp:hover { background: #1fbe5b; }
+        .btn-ghost { border-color: #cbd5e1; color: var(--nuit); background: #fff; }
+        .btn-ghost:hover { border-color: var(--nuit); }
+        .btn svg { width: 20px; height: 20px; flex-shrink: 0; }
 
         /* ==========================================================================
-           1. NAVIGATION (HEADER & LOGO)
+           1. NAVIGATION
            ========================================================================== */
-        nav {
-            background-color: #0f172a; 
-            position: fixed; top: 0; left: 0; width: 100%; height: 80px;
-            display: flex; align-items: center; justify-content: flex-start;
-            padding: 0 50px; box-sizing: border-box; z-index: 1000;
-            transition: all 0.3s ease;
+        .nav {
+            position: fixed; inset: 0 0 auto 0; height: 72px; z-index: 1000;
+            background: rgba(15,23,42,.97); backdrop-filter: blur(8px);
+            transition: box-shadow .3s;
         }
-
-        /* Rétractation de la barre au défilement */
-        nav.scrolled {
-            height: 70px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
-        }
-
-        /* --- LE LOGO --- */
-        nav .logo {
-            position: absolute; left: 50px;
-            color: #ffffff; font-size: 28px; font-weight: 800;
-            text-decoration: none; letter-spacing: 4px;
-            transition: all 0.4s ease; z-index: 1001;
-        }
-
-        /* Le logo glisse au centre au scroll */
-        nav.scrolled .logo {
-            left: 50%;
-            transform: translateX(-50%);
-        }
-
-        /* --- LA NAVIGATION HORIZONTALE EN TEXTE --- */
-        .nav-horizontale {
-            display: flex; list-style: none; gap: 30px;
-            position: absolute; right: 120px; /* Se place juste à côté du hamburger */
-            margin: 0; padding: 0;
-            transition: opacity 0.3s ease, visibility 0.3s ease;
-        }
-
-        /* Elle disparait au scroll */
-        nav.scrolled .nav-horizontale {
-            opacity: 0;
-            visibility: hidden;
-        }
-
-        .nav-horizontale li a {
-            color: #cbd5e1; text-decoration: none; font-size: 1rem; transition: color 0.3s;
-        }
-        .nav-horizontale li a:hover { color: #38bdf8; }
-
-        /* --- LE BOUTON HAMBURGER (Toujours là) --- */
-        .hamburger {
-            display: flex; flex-direction: column; gap: 6px; cursor: pointer;
-            position: absolute; right: 50px; z-index: 1001;
-        }
-        
-        .hamburger span {
-            width: 30px; height: 3px; background-color: #ffffff; border-radius: 3px;
-            transition: all 0.3s ease;
-        }
-        
-        /* Animation de la croix (X) */
-        .hamburger.active span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
-        .hamburger.active span:nth-child(2) { opacity: 0; }
-        .hamburger.active span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
-
-        /* --- LE MENU DÉROULANT --- */
-        .nav-deroulante {
-            position: absolute; top: 100%; left: 0; width: 100%;
-            background-color: #0f172a; display: flex; flex-direction: column;
-            align-items: center; margin: 0; padding: 0;
-            max-height: 0; overflow: hidden; /* Caché par défaut */
-            transition: max-height 0.4s ease;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.3); list-style: none;
-        }
-        
-        /* Révélation au clic */
-        .nav-deroulante.active { max-height: 350px; }
-        
-        .nav-deroulante li { width: 100%; text-align: center; }
-        .nav-deroulante li a {
-            display: block; padding: 15px 0; border-top: 1px solid #1e293b;
-            color: #cbd5e1; text-decoration: none; font-size: 1.1rem; transition: all 0.3s;
-        }
-        .nav-deroulante li a:hover { color: #38bdf8; background-color: #1e293b; }
+        .nav.scrolled { box-shadow: 0 4px 20px rgba(0,0,0,.3); }
+        .nav .container { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+        .logo { color: #fff; font-size: 26px; font-weight: 800; letter-spacing: 4px; text-decoration: none; }
+        .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; margin: 0; padding: 0; }
+        .nav-links a { color: #cbd5e1; text-decoration: none; font-size: .95rem; transition: color .2s; }
+        .nav-links a:hover { color: var(--ciel); }
+        .nav-links .nav-cta { background: var(--bleu); color: #fff; padding: 10px 18px; border-radius: 8px; font-weight: 600; }
+        .nav-links .nav-cta:hover { background: var(--bleu-fonce); color: #fff; }
+        .nav-tel { display: none; color: #fff; }
+        .hamburger { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
+        .hamburger span { display: block; width: 26px; height: 3px; margin: 5px 0; background: #fff; border-radius: 3px; transition: .3s; }
+        .hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+        .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+        .hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
         /* ==========================================================================
-           2. SECTION : ACCUEIL (HERO)
+           2. HERO
            ========================================================================== */
-        #accueil {
-            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 100px 20px 20px;
+        .hero {
+            padding: 150px 0 90px;
+            background: radial-gradient(1200px 500px at 85% 0%, #dbeafe 0%, transparent 60%), linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
         }
+        .hero .container { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; }
+        .hero h1 { font-size: clamp(2rem, 4.4vw, 3.2rem); font-weight: 800; letter-spacing: -.02em; }
+        .hero h1 .accent { color: var(--bleu); }
+        .hero-slogan { font-size: 1.15rem; font-weight: 600; color: var(--nuit); margin: 0 0 12px; }
+        .hero-sub { font-size: 1.1rem; color: var(--gris); margin: 0 0 32px; max-width: 560px; }
+        .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
+        .hero-ctas .btn { padding: 15px 22px; }
+        .hero-trust { display: flex; flex-wrap: wrap; gap: 10px 24px; list-style: none; padding: 0; margin: 0; color: var(--nuit); font-weight: 500; font-size: .95rem; }
+        .hero-trust li { display: flex; align-items: center; gap: 8px; }
+        .hero-trust li::before { content: "✓"; color: var(--vert); font-weight: 800; }
 
-        #accueil h1 {
-            font-size: 3.5rem;
-            color: #0f172a;
-            margin-bottom: 20px;
-            max-width: 900px;
+        .price-card {
+            background: #fff; border-radius: 20px; padding: 36px 32px; text-align: center;
+            box-shadow: 0 24px 60px rgba(15,23,42,.14); border: 1px solid var(--bord); position: relative;
         }
-
-        #accueil p {
-            font-size: 1.3rem;
-            color: #475569;
-            max-width: 800px;
-            margin-bottom: 30px;
-        }
-
-        .cta-button {
-            background-color: #0f172a;
-            color: white;
-            padding: 16px 32px;
-            font-size: 1.2rem;
-            font-weight: bold;
-            text-decoration: none;
-            border-radius: 8px;
-            transition: background-color 0.3s ease, transform 0.2s ease;
-            box-shadow: 0 4px 6px rgba(37, 99, 235, 0.2);
-            margin-top: 20px;
-        }
-
-        .cta-button:hover {
-            background-color: #1d4ed8;
-            transform: translateY(-2px);
-        }
+        .price-card .tag { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--nuit); color: #fff; padding: 6px 16px; border-radius: 999px; font-size: .8rem; font-weight: 600; white-space: nowrap; }
+        .price-card .label { color: var(--gris); font-weight: 500; margin: 8px 0 4px; }
+        .price-card .old { font-size: 1.4rem; color: #94a3b8; text-decoration: line-through; margin-right: 10px; }
+        .price-card .new { font-size: 3.4rem; font-weight: 800; color: var(--nuit); }
+        .price-card .new small { font-size: 1.2rem; font-weight: 600; }
+        .price-card .explain { background: #ecfdf5; color: #065f46; border-radius: 12px; padding: 14px; font-size: .95rem; margin: 18px 0 0; }
+        .price-card .note { font-size: .8rem; color: var(--gris); margin: 14px 0 0; }
 
         /* ==========================================================================
-           3. SECTION : QUI SOMMES-NOUS & VISION
+           3. AVANCE IMMÉDIATE
            ========================================================================== */
-        #qui-sommes-nous {
-            padding: 100px 20px;
-            max-width: 1000px; 
-            margin: 0 auto;
-            min-height: 60vh;
+        .avance { background: var(--nuit); color: #cbd5e1; }
+        .avance h2 { color: #fff; }
+        .avance .eyebrow { color: var(--ciel); }
+        .avance .section-intro { color: #94a3b8; }
+        .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; counter-reset: step; }
+        .step { background: var(--nuit-2); border: 1px solid #334155; border-radius: var(--rayon); padding: 32px 26px; position: relative; }
+        .step::before {
+            counter-increment: step; content: counter(step);
+            display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%;
+            background: rgba(56,189,248,.15); color: var(--ciel); font-weight: 800; font-size: 1.2rem; margin-bottom: 18px;
         }
-
-        #qui-sommes-nous h2 {
-            font-size: 2.5rem;
-            color: #0f172a;
-            text-align: center;
-            margin-bottom: 20px;
-        }
-
-        .profiles-container {
-            display: flex;
-            gap: 40px;
-            justify-content: center;
-            margin-top: 50px;
-            flex-wrap: wrap; 
-        }
-
-        .profile-card {
-            flex: 1;
-            min-width: 300px;
-            background: #ffffff;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.05); 
-            text-align: center;
-        }
-
-        .profile-image {
-            width: 160px;
-            height: 160px;
-            border-radius: 50%; 
-            margin: 0 auto 20px auto;
-            object-fit: cover; 
-            border: 4px solid #eff6ff;
-        }
-
-        .placeholder {
-            background-color: #cbd5e1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #475569;
-            font-weight: bold;
-        }
-
-        .profile-card h3 {
-            margin: 0 0 5px 0;
-            color: #0f172a;
-            font-size: 1.5rem;
-        }
-
-        .profile-card h4 {
-            margin: 0 0 15px 0;
-            color: #2563eb;
-            font-size: 1rem;
-            font-weight: 600;
-        }
-
-        .profile-card p {
-            color: #475569;
-            font-size: 1.05rem;
-            text-align: justify;
-        }
-
-        /* Sous-section : Vision */
-        .vision-section {
-            background-color: #0f172a; 
-            color: #ffffff;
-            padding: 80px 20px;
-            text-align: center;
-        }
-
-        .vision-content {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .vision-content h2 {
-            font-size: 2.2rem;
-            margin-bottom: 30px;
-            color: #ffffff; 
-        }
-
-        .vision-content p {
-            font-size: 1.15rem;
-            line-height: 1.8;
-            margin-bottom: 20px;
-            color: #cbd5e1;
-            text-align: justify;
-        }
+        .step h3 { color: #fff; font-size: 1.15rem; }
+        .step p { margin: 0; font-size: .98rem; }
+        .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
+        .compare div { border-radius: var(--rayon); padding: 26px; }
+        .compare .avant { background: rgba(148,163,184,.08); border: 1px dashed #475569; }
+        .compare .apres { background: rgba(56,189,248,.1); border: 1px solid var(--ciel); }
+        .compare h3 { color: #fff; font-size: 1.05rem; margin-bottom: 8px; }
+        .compare p { margin: 0; font-size: .95rem; }
 
         /* ==========================================================================
-           4. SECTION : TARIFS & CARROUSEL
+           4. MÉTHODE
            ========================================================================== */
-        .tarifs-section {
-            padding: 100px 20px;
-            background-color: #f8fafc;
-            text-align: center;
-            overflow: hidden; 
-        }
-
-        .tarifs-section h2 {
-            font-size: 2.5rem;
-            color: #0f172a;
-            margin-bottom: 50px;
-        }
-
-        .tarifs-subtitle {
-            text-align: center;
-            max-width: 750px; 
-            /* On passe de 50px à 80px d'espace en bas */
-            margin: 0 auto 80px auto; 
-            color: #64748b; 
-            font-size: 1.15rem;
-            line-height: 1.6;
-        }
-
-        .carousel-container {
-            position: relative;
-            max-width: 1000px;
-            /* On passe la hauteur de 450px à 550px pour laisser respirer la grande carte */
-            height: 550px; 
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        /* Contrôles du carrousel */
-        .carousel-btn {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: #0f172a;
-            color: white;
-            border: none;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            font-size: 1.5rem;
-            cursor: pointer;
-            z-index: 10;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-            transition: background 0.3s;
-        }
-
-        .carousel-btn:hover { background: #1d4ed8; }
-        .prev-btn { left: 10px; }
-        .next-btn { right: 10px; }
-
-        /* Cartes de tarifs */
-        .carousel-track {
-            position: relative;
-            width: 100%;
-            height: 100%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .tarif-card {
-            position: absolute;
-            width: 320px;
-            background: #ffffff;
-            border-radius: 16px;
-            padding: 40px 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-            transition: all 0.5s ease-in-out; 
-            border-top: 6px solid #0f172a;
-        }
-
-        /* Positions 3D du carrousel */
-        .tarif-card.active { transform: translateX(0) scale(1); z-index: 3; opacity: 1; }
-        .tarif-card.left { transform: translateX(-60%) scale(0.85); z-index: 2; opacity: 0.6; cursor: pointer; }
-        .tarif-card.right { transform: translateX(60%) scale(0.85); z-index: 2; opacity: 0.6; cursor: pointer; }
-
-        /* Typographie des cartes */
-        .tarif-card h3 { font-size: 1.6rem; color: #0f172a; margin-top: 0; }
-        .prix-barre { font-size: 1.2rem; color: #94a3b8; display: block; }
-        .prix-reel { font-size: 2.2rem; font-weight: bold; color: #0f172a; display: block; margin: 10px 0; }
-        .credit-impot-badge { display: inline-block; background: #dbeafe; color: #1e40af; padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; margin-bottom: 20px;}
-        
-        .tarif-features { list-style: none; padding: 0; text-align: left; margin-bottom: 30px;}
-        .tarif-features li { margin-bottom: 10px; color: #475569; }
-        .tarif-features li::before { content: "✓ "; color: #2563eb; font-weight: bold; }
-
-        /* Encadré d'adhésion (Garanties) */
-        .adhesion-box {
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); 
-            border-radius: 16px;
-            padding: 30px 40px;
-            max-width: 600px;
-            margin: 140px auto 50px auto; 
-            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-        }
-
-        .adhesion-box h4 {
-            text-align: center;
-            color: #ffffff; 
-            font-size: 1.3rem;
-            margin-top: 0;
-            margin-bottom: 25px;
-        }
-
-        .premium-list {
-            list-style: none; 
-            padding: 0;
-            margin: 0;
-            display: flex;
-            flex-direction: column;
-            gap: 15px; 
-        }
-
-        .premium-list li {
-            display: flex;
-            align-items: center; 
-            font-size: 1.1rem;
-            color: #cbd5e1;
-            text-align: left; 
-        }
-
-        .premium-list li::before {
-            content: '✓';
-            color: #38bdf8;
-            font-weight: bold;
-            font-size: 1.1rem;
-            margin-right: 15px;
-            background: rgba(56, 189, 248, 0.15); 
-            width: 28px;
-            height: 28px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 50%; 
-            flex-shrink: 0; 
-        }
+        .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .feature { background: var(--clair); border-radius: var(--rayon); padding: 32px 28px; border: 1px solid var(--bord); }
+        .feature .icon { font-size: 2rem; margin-bottom: 14px; }
+        .feature h3 { font-size: 1.2rem; }
+        .feature p { margin: 0; color: var(--gris); }
+        .vision { max-width: 760px; margin: 56px auto 0; text-align: center; font-size: 1.1rem; color: var(--texte); }
+        .vision strong { color: var(--nuit); }
 
         /* ==========================================================================
-           5. SECTION : FICHES DE RÉVISIONS (PDF)
+           5. TARIFS
            ========================================================================== */
+        .tarifs { background: var(--clair); }
+        .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
+        .plan {
+            background: #fff; border-radius: 20px; padding: 36px 28px; border: 1px solid var(--bord);
+            display: flex; flex-direction: column; box-shadow: 0 10px 30px rgba(15,23,42,.06); position: relative;
+        }
+        .plan.phare { border: 2px solid var(--bleu); box-shadow: 0 20px 50px rgba(37,99,235,.18); }
+        .plan .badge { position: absolute; top: -14px; left: 28px; background: var(--bleu); color: #fff; padding: 5px 14px; border-radius: 999px; font-size: .8rem; font-weight: 600; }
+        .plan h3 { font-size: 1.35rem; margin-bottom: 4px; }
+        .plan .desc { color: var(--gris); font-size: .95rem; margin: 0 0 20px; }
+        .plan .prix { font-size: 2.3rem; font-weight: 800; color: var(--nuit); line-height: 1.1; }
+        .plan .prix small { font-size: 1rem; font-weight: 500; color: var(--gris); }
+        .plan .prix-old { color: #94a3b8; text-decoration: line-through; font-size: 1.1rem; margin-right: 6px; font-weight: 500; }
+        .plan .sous-prix { font-size: .9rem; color: var(--gris); margin: 6px 0 22px; }
+        .plan ul { list-style: none; padding: 0; margin: 0 0 28px; flex: 1; }
+        .plan li { padding: 7px 0 7px 28px; position: relative; font-size: .97rem; }
+        .plan li::before { content: "✓"; position: absolute; left: 0; color: var(--bleu); font-weight: 800; }
+        .plan .btn { width: 100%; }
+        .plan table { width: 100%; border-collapse: collapse; font-size: .92rem; margin-bottom: 18px; }
+        .plan td { padding: 8px 0; border-bottom: 1px solid var(--bord); }
+        .plan td:last-child { text-align: right; font-weight: 600; color: var(--nuit); white-space: nowrap; }
+        .bonus { max-width: 760px; margin: 48px auto 0; background: #fff; border: 1px solid var(--bord); border-radius: var(--rayon); padding: 26px 30px; }
+        .bonus h3 { font-size: 1.05rem; margin-bottom: 10px; }
+        .bonus ul { margin: 0; padding-left: 20px; }
+        .petit { font-size: .82rem; color: var(--gris); text-align: center; margin-top: 24px; }
+
         /* ==========================================================================
-           6. SECTION : RÉSERVATION (CONTACT)
+           6. ÉQUIPE
            ========================================================================== */
-        .reservation-section {
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-            padding: 100px 20px;
-            text-align: center;
-            color: white;
-        }
+        .team { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; max-width: 960px; margin: 0 auto; }
+        .member { display: flex; gap: 24px; align-items: flex-start; background: var(--clair); border: 1px solid var(--bord); border-radius: 20px; padding: 28px; }
+        .member picture { flex-shrink: 0; }
+        .member img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 4px solid #fff; box-shadow: 0 6px 16px rgba(15,23,42,.12); }
+        .member h3 { margin-bottom: 2px; font-size: 1.35rem; }
+        .member .role { color: var(--bleu); font-weight: 600; font-size: .92rem; margin: 0 0 10px; }
+        .member p { margin: 0; font-size: .97rem; }
 
-        .reservation-section h2 { font-size: 2.5rem; margin-bottom: 20px; color: #fff; }
-        .reservation-intro { font-size: 1.15rem; color: #cbd5e1; max-width: 600px; margin: 0 auto 40px auto; }
-
-        .single-booking-card {
-            background-color: #ffffff;
-            border-radius: 12px;
-            padding: 50px 30px;
-            max-width: 600px;
-            margin: 0 auto;
-            color: #0f172a;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-        }
-
-        .single-booking-card h3 { font-size: 1.8rem; color: #0f172a; margin-top: 0; margin-bottom: 15px; }
-        .single-booking-card p { color: #475569; margin-bottom: 30px; font-size: 1.1rem; }
-
-        .calendly-btn-large {
-            display: inline-block;
-            background-color: #0f172a;
-            color: white;
-            padding: 16px 32px;
-            text-decoration: none;
-            font-size: 1.2rem;
-            font-weight: bold;
-            border-radius: 8px;
-            transition: background-color 0.3s, transform 0.2s;
-        }
-
-        .calendly-btn-large:hover { background-color: #1d4ed8; color: white; transform: translateY(-2px); }
         /* ==========================================================================
-           7. SECTION : AVIS / TÉMOIGNAGES
+           7. AVIS
            ========================================================================== */
-        .avis-section {
-            background-color: #0b1120; /* Mode sombre très profond, en harmonie avec le footer */
-            color: #ffffff;
-            padding: 100px 20px;
-            text-align: center;
-        }
+        .avis { background: var(--nuit-3); color: #cbd5e1; }
+        .avis h2 { color: #fff; }
+        .avis .section-intro { color: #94a3b8; }
+        .avis-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .avis-card { margin: 0; background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%); border: 1px solid #334155; border-radius: var(--rayon); padding: 32px 28px; display: flex; flex-direction: column; }
+        .stars { color: #fbbf24; font-size: 1.3rem; letter-spacing: 2px; margin-bottom: 14px; }
+        .half-star { background: linear-gradient(90deg, #fbbf24 50%, #334155 50%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+        .avis-card blockquote { margin: 0 0 20px; font-style: italic; line-height: 1.7; flex: 1; }
+        .avis-card figcaption strong { display: block; color: #fff; }
+        .avis-card figcaption span { color: var(--ciel); font-size: .9rem; }
 
-        .avis-section h2 {
-            font-size: 2.5rem;
-            margin-bottom: 15px;
-        }
-
-        .avis-subtitle {
-            color: #94a3b8;
-            font-size: 1.15rem;
-            max-width: 600px;
-            margin: 0 auto 50px auto;
-        }
-
-        .avis-container {
-            display: flex;
-            gap: 30px;
-            justify-content: center;
-            max-width: 1200px;
-            margin: 0 auto;
-            flex-wrap: wrap; 
-        }
-
-        .avis-card {
-            background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
-            border: 1px solid #334155;
-            border-radius: 16px;
-            padding: 40px 30px;
-            flex: 1;
-            min-width: 280px;
-            text-align: left;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-            transition: transform 0.3s ease;
-        }
-
-        .avis-card:hover {
-            transform: translateY(-5px); /* Effet d'élévation fluide au survol */
-        }
-
-        .stars {
-            color: #fbbf24; /* Jaune doré premium */
-            font-size: 1.5rem;
-            letter-spacing: 2px;
-            margin-bottom: 20px;
-        }
-
-        .avis-texte {
-            font-size: 1.1rem;
-            color: #cbd5e1;
-            font-style: italic;
-            line-height: 1.7;
-            margin-bottom: 25px;
-        }
-
-        .avis-auteur strong {
-            display: block;
-            color: #ffffff;
-            font-size: 1.1rem;
-        }
-
-        .avis-auteur span {
-            color: #38bdf8; /* Accent bleu clair pour le niveau scolaire */
-            font-size: 0.9rem;
-        }
-        /* L'astuce de la demi-étoile */
-        .half-star {
-            /* Un dégradé coupé net : 50% jaune, 50% gris foncé (couleur de la bordure) */
-            background: linear-gradient(90deg, #fbbf24 50%, #334155 50%);
-            background-clip: text;
-            -webkit-background-clip: text; /* Applique le fond uniquement sur le texte (l'étoile) */
-            -webkit-text-fill-color: transparent; /* Rend la vraie couleur de l'étoile transparente */
-            display: inline-block;
-        }
         /* ==========================================================================
-           8. PIED DE PAGE (FOOTER)
+           8. ZONE
            ========================================================================== */
-        .site-footer {
-            background-color: #0b1120; 
-            color: #cbd5e1;
-            padding: 60px 20px 20px; 
-            border-top: 1px solid #1e293b; 
-        }
+        .zone .container { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+        .zone h2 { text-align: left; }
+        .zone .eyebrow { text-align: left; }
+        .villes { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 20px 0 0; }
+        .villes li { background: var(--clair); border: 1px solid var(--bord); border-radius: 999px; padding: 8px 16px; font-size: .93rem; color: var(--nuit); font-weight: 500; }
+        .zone-box { background: linear-gradient(135deg, #eff6ff, #f8fafc); border: 1px solid #bfdbfe; border-radius: 20px; padding: 32px; }
+        .zone-box h3 { font-size: 1.2rem; }
+        .zone-box p { margin: 0 0 12px; }
 
-        .footer-container {
-            max-width: 800px; 
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-around; 
-            flex-wrap: wrap; 
-            gap: 40px;
-            margin-bottom: 50px; 
-        }
-
-        .footer-col h4 {
-            color: #ffffff;
-            font-size: 1.2rem;
-            margin-top: 0;
-            margin-bottom: 20px;
-        }
-
-        .footer-col ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: flex;
-            flex-direction: column;
-            gap: 15px; 
-        }
-
-        .footer-col ul li a {
-            color: #94a3b8;
-            text-decoration: none;
-            transition: color 0.3s ease;
-            display: flex;
-            align-items: center; 
-            gap: 12px; 
-        }
-
-        .footer-col ul li a:hover { color: #38bdf8; }
-
-        .footer-bottom {
-            text-align: center;
-            border-top: 1px solid #1e293b;
-            padding-top: 30px;
-        }
-
-        .footer-logo {
-            color: #ffffff;
-            font-size: 28px;
-            font-weight: bold;
-            text-decoration: none;
-            letter-spacing: 4px;
-            display: block;
-            margin-bottom: 10px;
-        }
-
-        .footer-bottom p { font-size: 0.85rem; color: #475569; margin: 0; }
-        .contact-phones {
-    display: flex;
-    flex-direction: column;
-    gap: 15px; /* Espace entre les deux numéros */
-    margin-top: 20px;
-}
-
-.phone-item {
-    display: flex;
-    align-items: center;
-    gap: 12px; /* Espace entre l'icône et le texte */
-    font-size: 1.1rem;
-    color: #0f172a; /* Le fameux bleu nuit d'Axiome */
-}
-
-.phone-item i {
-    color: #1d4ed8; /* Le bleu vif au survol de tes boutons pour faire ressortir l'icône */
-    font-size: 1.3rem;
-}
-
-        @media (max-width: 768px) {
-            .footer-container { flex-direction: column; text-align: center; }
-            .footer-col ul li a { justify-content: center; }
-        }
         /* ==========================================================================
-           9. RESPONSIVE DESIGN (MOBILES & TABLETTES)
+           9. FAQ
            ========================================================================== */
-        @media (max-width: 768px) {
-            /* --- Typographie et Espacements --- */
-            h1 { font-size: 2.2rem !important; }
-            h2 { font-size: 1.8rem !important; }
-            p { font-size: 1.05rem !important; }
-            
-           /* --- Navigation Mobile --- */
-            .nav-horizontale { display: none !important; } /* On cache les liens textes */
-            nav { padding: 0 20px; justify-content: space-between; }
-            /* Le logo et le hamburger restent fixes sur les bords, sans se centrer */
-            nav .logo, nav.scrolled .logo { position: static; transform: none; left: auto; font-size: 22px; }
-            .hamburger { position: static; }
-            
-            /* Afficher le bouton Hamburger */
-            .hamburger { display: flex; }
-            
-            /* Menu déroulant caché vers le haut par défaut */
-            nav ul {
-                position: absolute;
-                top: 80px; /* En dessous de la barre de navigation */
-                left: 0;
-                width: 100%;
-                background-color: #0f172a;
-                flex-direction: column;
-                align-items: center;
-                gap: 0;
-                padding: 0;
-                max-height: 0;
-                overflow: hidden;
-                transition: max-height 0.4s ease;
-                box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        .faq { background: var(--clair); }
+        .faq-list { max-width: 820px; margin: 0 auto; }
+        .faq details { background: #fff; border: 1px solid var(--bord); border-radius: 12px; margin-bottom: 12px; padding: 0 24px; }
+        .faq summary { cursor: pointer; list-style: none; padding: 20px 32px 20px 0; font-weight: 600; color: var(--nuit); position: relative; }
+        .faq summary::-webkit-details-marker { display: none; }
+        .faq summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 1.5rem; color: var(--bleu); transition: transform .2s; }
+        .faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+        .faq details p { margin: 0 0 20px; color: var(--texte); }
+
+        /* ==========================================================================
+           10. CONTACT
+           ========================================================================== */
+        .contact { background: linear-gradient(135deg, var(--nuit) 0%, var(--nuit-2) 100%); color: #cbd5e1; text-align: center; }
+        .contact h2 { color: #fff; }
+        .contact .section-intro { color: #94a3b8; margin-bottom: 40px; }
+        .contact-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-bottom: 40px; }
+        .contact .btn-ghost { background: transparent; color: #fff; border-color: #475569; }
+        .contact .btn-ghost:hover { border-color: #fff; }
+        .contact-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 860px; margin: 0 auto; }
+        .contact-cards a { display: block; text-decoration: none; background: rgba(255,255,255,.05); border: 1px solid #334155; border-radius: 12px; padding: 18px; color: #fff; font-weight: 600; transition: border-color .2s; }
+        .contact-cards a:hover { border-color: var(--ciel); }
+        .contact-cards span { display: block; font-weight: 400; color: #94a3b8; font-size: .85rem; margin-bottom: 2px; }
+
+        /* ==========================================================================
+           11. FOOTER
+           ========================================================================== */
+        .footer { background: var(--nuit-3); color: #94a3b8; padding: 56px 0 28px; border-top: 1px solid var(--nuit-2); font-size: .95rem; }
+        .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+        .footer h3 { color: #fff; font-size: 1.05rem; margin-bottom: 14px; }
+        .footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+        .footer a { text-decoration: none; color: #94a3b8; }
+        .footer a:hover { color: var(--ciel); }
+        .footer .logo { display: inline-block; margin-bottom: 10px; }
+        .footer-bottom { border-top: 1px solid var(--nuit-2); padding-top: 24px; text-align: center; font-size: .85rem; color: #64748b; }
+
+        /* Barre d'action fixe sur mobile */
+        .mobile-bar { display: none; }
+
+        /* ==========================================================================
+           12. RESPONSIVE
+           ========================================================================== */
+        @media (max-width: 980px) {
+            .hero .container, .zone .container { grid-template-columns: 1fr; gap: 40px; }
+            .plans, .avis-grid, .features, .steps { grid-template-columns: 1fr; max-width: 560px; margin-left: auto; margin-right: auto; }
+            .plan.phare { order: -1; }
+            .team { grid-template-columns: 1fr; max-width: 560px; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 860px) {
+            .hamburger { display: block; }
+            .nav-tel { display: inline-flex; margin-left: auto; padding: 8px; }
+            .nav-tel svg { width: 22px; height: 22px; }
+            .nav-links {
+                position: absolute; top: 72px; left: 0; right: 0; flex-direction: column; gap: 0;
+                background: var(--nuit); max-height: 0; overflow: hidden; transition: max-height .35s ease;
+                box-shadow: 0 10px 20px rgba(0,0,0,.3);
             }
-            
-            /* Classe qui s'active pour dérouler le menu */
-            nav ul.active {
-                max-height: 300px;
-            }
-            
-            nav ul li { width: 100%; text-align: center; }
-            
-            nav ul li a {
-                display: block;
-                padding: 15px 0;
-                border-top: 1px solid #1e293b;
-            }
-
-            /* Animation de la croix (X) pour le hamburger quand cliqué */
-            .hamburger.active span:nth-child(1) {
-                transform: translateY(9px) rotate(45deg);
-            }
-            .hamburger.active span:nth-child(2) {
-                opacity: 0; /* La barre du milieu disparaît */
-            }
-            .hamburger.active span:nth-child(3) {
-                transform: translateY(-9px) rotate(-45deg);
-            }
-            
-            /* --- Accueil --- */
-            #accueil { padding: 120px 15px 40px; }
-            
-            /* --- Qui sommes-nous --- */
-            .profiles-container { flex-direction: column; gap: 30px; }
-            .profile-card { min-width: 100%; padding: 20px; box-sizing: border-box; }
-            
-            /* --- Vision --- */
-            .vision-section { padding: 50px 15px; }
-            
-            /* --- Tarifs & Carrousel --- */
-            .tarifs-section { padding: 60px 15px; }
-            .carousel-container { height: 600px; } /* Adapté à la hauteur de la carte mobile */
-            .tarif-card { width: 85%; padding: 30px 15px; }
-            
-            /* Astuce pour le carrousel mobile : on cache les côtés */
-            .tarif-card.left, .tarif-card.right { 
-                opacity: 0 !important; 
-                pointer-events: none; 
-                transform: translateX(0) scale(0.8); 
-            }
-            .tarif-card.active { transform: translateX(0) scale(1); }
-            
-            .adhesion-box { margin-top: 50px; padding: 25px 20px; width: 90%; box-sizing: border-box; }
-            .premium-list li { font-size: 1rem; align-items: flex-start; }
-            .premium-list li::before { margin-top: 2px; }
-            
-            /* --- PDFs --- */
-            .fiches-section { padding: 60px 15px; }
-            
-            /* --- Réservation --- */
-            .reservation-section { padding: 60px 15px; }
-            .single-booking-card { padding: 30px 20px; width: 90%; box-sizing: border-box; }
-            .calendly-btn-large { width: 100%; box-sizing: border-box; padding: 15px 10px; font-size: 1.1rem; }
-            
-            /* --- Avis --- */
-            .avis-section { padding: 60px 15px; }
-            .avis-container { flex-direction: column; gap: 20px; }
-            
-            /* --- Footer --- */
-            .footer-container { gap: 30px; }
+            .nav-links.open { max-height: 480px; }
+            .nav-links li { width: 100%; text-align: center; }
+            .nav-links a { display: block; padding: 15px 0; border-top: 1px solid var(--nuit-2); font-size: 1.05rem; }
+            .nav-links .nav-cta { border-radius: 0; }
         }
-
+        @media (max-width: 640px) {
+            section { padding: 64px 0; }
+            .hero { padding: 110px 0 56px; }
+            .hero-ctas .btn { width: 100%; }
+            .compare, .contact-cards, .footer-grid { grid-template-columns: 1fr; }
+            .member { flex-direction: column; align-items: center; text-align: center; }
+            .price-card .new { font-size: 2.8rem; }
+            body { padding-bottom: 72px; }
+            .mobile-bar {
+                display: grid; grid-template-columns: 1fr 1fr; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 999;
+                padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: #fff; box-shadow: 0 -6px 20px rgba(15,23,42,.12);
+            }
+            .mobile-bar .btn { padding: 12px 8px; font-size: .92rem; white-space: nowrap; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            * { transition: none !important; }
+        }
     </style>
 </head>
 <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
 
     <!-- ==========================================================================
          NAVIGATION
          ========================================================================== -->
-    <nav id="navbar">
-        <a href="#accueil" class="logo">AXIOME</a>
-        
-        <ul class="nav-horizontale">
-            <li><a href="#qui-sommes-nous">Qui sommes-nous ?</a></li>
-            <li><a href="#tarifs">Nos formules et tarifs</a></li>
-            <li><a href="#fiches">Les fiches de révisions</a></li>
-            <li><a href="#contact">Réserver un cours</a></li>
-            <li><a href="#partenaires">Nos partenaires </a></li>
-        </ul>
-
-        <div class="hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-
-        <ul class="nav-deroulante" id="nav-menu">
-            <li><a href="#qui-sommes-nous">Qui sommes-nous ?</a></li>
-            <li><a href="#tarifs">Nos formules et tarifs</a></li>
-            <li><a href="#fiches">Les fiches de révisions</a></li>
-            <li><a href="#contact">Réserver un cours</a></li>
-            <li><a href="partenaires.html">Nos partenaires </a></li>
-        </ul>
-    </nav>
-
-    <!-- ==========================================================================
-         SECTION 1 : ACCUEIL
-         ========================================================================== -->
-    <section id="accueil">
-        <h1> Comprendre, s'organiser, exceller : la méthode scientifique appliquée à vos révisions.</h1>
-        <p>Des cours particuliers à domicile ou en classes virtuelles axés sur la méthode, l'accompagnement et les résultats. Étant en école d'ingénieur, nous transmettons les stratégies qui font la différence.</p>
-        <a href="#contact" class="cta-button">Réserver un créneau</a>
-    </section>
-
-    <!-- ==========================================================================
-         SECTION 2 : QUI SOMMES-NOUS ?
-         ========================================================================== -->
-    <section id="qui-sommes-nous">
-        <h2>Qui se cache derrière Axiome ?</h2>
-        
-        <div class="profiles-container">
-            <!-- Profil Victor -->
-            <div class="profile-card">
-                <img src="image/Photo_Victor.JPEG" alt="Portrait de Victor" class="profile-image">
-                <h3>Victor</h3>
-                <h4>Co-fondateur & Étudiant Ingénieur</h4>
-                <p>Passionné par les sciences et le sport, j'ai à cœur d'aider les élèves à structurer leur méthode de travail. Mon objectif est de prouver que la réussite est avant tout une question d'organisation et de rigueur.</p>
-            </div>
-
-            <!-- Profil Nathan -->
-            <div class="profile-card">
-                <img src="image/Photo_Nathan.jpg" alt="Portrait de Nathan" class="profile-image" style="object-position: 80% 70%;">
-                <h3>Nathan</h3>
-                <h4>Co-fondateur & Etudiant ingénieur</h4>
-                <p>Habitué à encadrer des jeunes au quotidien, notamment en tant que chef scout auprès des 14-17 ans, je connais bien cette génération. Si votre enfant est fâché avec les mathématiques ou semble démotivé par le système classique, c'est souvent qu'il n'a tout simplement pas trouvé l'approche ou le professeur qui lui correspond.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==========================================================================
-         SECTION 3 : LA VISION
-         ========================================================================== -->
-    <section class="vision-section">
-        <div class="vision-content">
-            <h2>Pourquoi avoir fondé Axiome ?</h2>
-            <p>L'idée d'Axiome est née d'un constat partagé lors de nos études d'ingénieurs : le système scolaire classique exige souvent des résultats, sans forcément enseigner aux élèves les méthodes concrètes pour y parvenir. Beaucoup d'élèves perdent confiance en eux, non pas par manque de capacités, mais simplement par manque d'organisation et de stratégie.</p>
-            <p>De plus, étant professeurs de sciences à domicile depuis maintenant 3 ans, nous avons remarqué chez plusieurs élèves la recherche d'une constante validation et donc d'une perte d'autonomie. De plus, c'est quand on sait expliquer une notion à ses camarades que cette dernière est acquise. C'est pourquoi, après réflexion nous sommes partis sur l'idée de minis-classes virtuelles/présentielle, en proposant aussi des cours plus personnalisés.  </p>
-            <p>C'est une approche qui ne se contente pas de faire réciter des leçons ou de corriger des devoirs, mais un accompagnement adapté à chaque élève. Notre mission est de transmettre ces méthodes qui nous ont permis de réussir, pour rendre vos enfants totalement autonomes.</p>
-        </div>
-    </section>
-
-    <!-- ==========================================================================
-         SECTION 4 : FORMULES & TARIFS (CARROUSEL)
-         ========================================================================== -->
-    <section id="tarifs" class="tarifs-section">
-        <h2>Nos Formules & Tarifs</h2>
-        <p class="tarifs-subtitle">
-            Que ce soit pour consolider les bases ou viser l'excellence aux épreuves du Brevet et du Baccalauréat, choisissez l'accompagnement qui correspond au profil de votre enfant. Nos méthodes de travail, utilisées en école d'ingénieurs, s'adaptent à chaque besoin.
-        </p>
-
-        <div class="carousel-container">
-            <button class="carousel-btn prev-btn">❮</button>
-            
-            <!-- Carte 1 : Cours Particulier (Solo) -->
-            <div class="tarif-card left">
-                <h3>Cours Individuel</h3>
-                <span class="prix-barre">À la carte selon vos et nos disponibilités.</span>
-                <span class="prix-reel">En visio ou à la maison !</span>
-                <span class="credit-impot-badge">Visio (20€/h) ou Domicile (22€/h*)</span>
-                <ul class="tarif-features">
-                    <li>Ciblage des chapitres des épreuves du Brevet ou du Bac Première/Terminale</li>
-                    <li>Flexibilité totale (ponctuel ou régulier)</li>
-                    <li><small>*Prix à domicile après 50% de crédit d'impôt</small></li>
+    <header class="nav" id="navbar">
+        <div class="container">
+            <a href="#accueil" class="logo" aria-label="Axiome, retour en haut de page">AXIOME</a>
+            <a href="tel:+33768360422" class="nav-tel" aria-label="Appeler Axiome">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav aria-label="Navigation principale">
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="#avance-immediate">Avance immédiate</a></li>
+                    <li><a href="#tarifs">Tarifs</a></li>
+                    <li><a href="#equipe">L'équipe</a></li>
+                    <li><a href="#avis">Avis</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-cta">Demander un cours</a></li>
                 </ul>
-            </div>
-
-            <!-- Carte 2 : Classes Visio (Groupe & Abonnements) -->
-            <div class="tarif-card active carte-phare">
-                <h3>Classes Visio (Max 6)</h3>
-                <span class="prix-barre">Abonnements</span>
-                <span class="prix-reel">Dès 135€ / mois </span>
-                <span class="credit-impot-badge" style="background: #fef3c7; color: #d97706; margin-top: 15px;">2h de cours par semaine + un accès aux bonus</span>
-                <ul class="tarif-features" style="margin-top: 20px;">
-                    <li><strong>Annuel: </strong> 135€/mois, jusqu'au Brevet/Bac (soit 16.9€/h)</li>
-                    <li><strong>Trimestriel:</strong> 145€/mois, engagement de 3 mois (soit 18.1€/h)</li>
-                    <li><strong>Mensuel:</strong> 155€/mois, sans engagement, prenant en compte 4 samedis (soit 19.4€/h)</li>
-                </ul>
-            </div>
-
-            <!-- Carte 3 : Stages Intensifs -->
-            <div class="tarif-card right">
-                <h3>Stages Intensifs</h3>
-                <span class="prix-barre">Disponibles uniquement sur les temps de vacances scolaires.</span>
-                <span class="prix-reel">Sur Mesure</span>
-                <span class="credit-impot-badge">Dès 8h / semaine</span>
-                <ul class="tarif-features">
-                    <li>À domicile ou en visio</li>
-                    <li>En solo ou en petit groupe</li>
-                    <li>Remise à niveau ou approfondissement vers l'excellence</li>
-                </ul>
-            </div>
-            
-            <button class="carousel-btn next-btn">&#10095;</button>
+            </nav>
         </div>
+    </header>
 
-        <!-- Encadré des garanties incluses -->
-        <div class="adhesion-box">
-            <h4>Avec un abonnement, vous aurez accès à :</h4>
-            <ul class="premium-list">
-                <li>Des fiches méthodes sur des exercices types de maths et de physique.</li>
-                <li>Un groupe WhatsApp réunissant Nathan, Victor et tous les élèves afin de s'entraider dès que vous avez un blocage</li>
-                <li>Les replays des classes visios</li>
-            </ul>
-        </div>
-    </section>
+    <main id="contenu">
 
     <!-- ==========================================================================
-         SECTION 5 : FICHES DE RÉVISIONS
+         HERO
          ========================================================================== -->
-    <!-- ==========================================================================
-         SECTION 6 : CONTACT / RÉSERVATION
-         ========================================================================== -->
-    <section id="avis" class="avis-section">
-        <h2>Ils ont franchi le cap</h2>
-        <p class="avis-subtitle">Découvrez les retours de nos élèves et de leurs parents après avoir assisté à plusieurs de nos séances.</p>
-        
-        <div class="avis-container">
-            <!-- Avis 1 -->
-            <div class="avis-card">
-                <div class="stars">★★★★★</div>
-                <p class="avis-texte">"Je suis vraiment très satisfaite de la façon dont Victor fonctionne. Les cours sont toujours très agréable les explications sont toujours faite de manière claires et même quand je ne comprenais pas, il s'adapte facilement et explique différement jusqu'à ce que je comprenne ! Il est super patient et à l'écoute, ce qui m'a beaucoup aidée à progresser."</p>
-                <div class="avis-auteur">
-                    <strong>Louna</strong>
-                    <span>Élève en Première</span>
+    <section class="hero" id="accueil">
+        <div class="container">
+            <div>
+                <h1>Cours particuliers de <span class="accent">maths et physique</span> à domicile à Strasbourg</h1>
+                <p class="hero-slogan">Comprendre, s'organiser, exceller.</p>
+                <p class="hero-sub">Du collège à la Terminale, Brevet et Bac : des étudiants ingénieurs qui transmettent à votre enfant la méthode qui fait la différence. À domicile en Alsace (Strasbourg, Kochersberg, Brumath) et dans le Jura, ou en visio.</p>
+                <div class="hero-ctas">
+                    <a href="contact.html" class="btn btn-primary">Demander un premier cours</a>
+                    <a href="https://wa.me/33768360422?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20les%20cours%20Axiome." class="btn btn-whatsapp" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.72.98 1-3.63-.24-.37a9.82 9.82 0 0 1 15.28-12.14 9.75 9.75 0 0 1 2.87 6.95c0 5.42-4.41 9.8-9.82 9.8zm8.36-18.15A11.75 11.75 0 0 0 12.04.2C5.5.2.2 5.5.2 12.03c0 2.09.55 4.13 1.59 5.92L.1 24l6.2-1.63a11.8 11.8 0 0 0 5.73 1.46h.01c6.53 0 11.84-5.3 11.84-11.83 0-3.16-1.23-6.13-3.47-8.36z"/></svg>
+                        Écrire sur WhatsApp
+                    </a>
                 </div>
+                <ul class="hero-trust">
+                    <li>Avance immédiate : 50 % déduits tout de suite</li>
+                    <li>Sans engagement</li>
+                    <li>Professeurs depuis 3 ans</li>
+                </ul>
             </div>
-            <!-- Avis 2-->
-            <div class="avis-card">
-                <div class="stars">★★★★★</div>
-                <p class="avis-texte">"Nathan est un super prof, très sympa et à l’écoute. Il explique vraiment bien et surtout avec des mots simples que je comprends, ce qui m’a beaucoup aidé en maths. Je me sentais beaucoup moins stressé avant les contrôles et j’ai vraiment vu la différence : ma moyenne est passée de 13 à 15,5. Je recommande vraiment !"</p>
-                <div class="avis-auteur">
-                    <strong>Matys</strong>
-                    <span>Élève de Terminale</span>
+
+            <aside class="price-card" aria-label="Tarif cours à domicile">
+                <span class="tag">Cours particulier à domicile</span>
+                <p class="label">Ce que vous payez réellement</p>
+                <div><span class="old">40 €</span><span class="new">20 €<small>/h</small></span></div>
+                <p class="explain"><strong>Avance immédiate du crédit d'impôt :</strong> l'État règle directement la moitié. Pas d'avance de frais, pas d'attente jusqu'à la déclaration d'impôts.</p>
+                <p class="note">Crédit d'impôt de 50 % (art. 199 sexdecies du CGI), dans la limite des plafonds en vigueur.</p>
+            </aside>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         AVANCE IMMÉDIATE
+         ========================================================================== -->
+    <section class="avance" id="avance-immediate">
+        <div class="container">
+            <span class="eyebrow">Service gratuit de l'Urssaf</span>
+            <h2>Vous ne payez que 50 % du cours, tout de suite</h2>
+            <p class="section-intro">Avec l'avance immédiate, le crédit d'impôt n'est plus remboursé un an plus tard : il est déduit dès le paiement. Le service est gratuit et sans démarche compliquée.</p>
+
+            <div class="steps">
+                <div class="step">
+                    <h3>On vous inscrit</h3>
+                    <p>Nous déclarons votre foyer auprès de l'Urssaf. Vous recevez un e-mail pour activer votre espace en quelques minutes, une seule fois.</p>
+                </div>
+                <div class="step">
+                    <h3>Les cours ont lieu</h3>
+                    <p>En fin de mois, vous recevez le récapitulatif des séances (dates et nombre d'heures) et la facture.</p>
+                </div>
+                <div class="step">
+                    <h3>Vous validez et payez la moitié</h3>
+                    <p>Vous validez la demande sur votre espace Urssaf. Seuls les 50 % restants sont prélevés, l'État paie le reste.</p>
                 </div>
             </div>
 
-            <!-- Avis 3 -->
-            <div class="avis-card">
-                <!-- Les 4 premières étoiles normales, et la dernière avec la classe half-star -->
-                <div class="stars">★★★★<span class="half-star">★</span></div>
-                <p class="avis-texte">"Anna a une moyenne de 11 en spé maths et je trouve que c'est un très bon résultat vu le niveau et l'exigence de la matière. Elle s'est toujours sentie très à l'aise avec Victor, il est bienveillant, à l'écoute et sait s'adapter à ses élèves, ce qui est vraiment appréciable !"</p>
-                <div class="avis-auteur">
-                    <strong>Anna et sa maman Géraldine</strong>
-                    <span>Élève en Première</span>
+            <div class="compare">
+                <div class="avant">
+                    <h3>Sans avance immédiate</h3>
+                    <p>Vous payez 40 €/h, puis vous attendez votre avis d'imposition l'année suivante pour récupérer 20 €.</p>
+                </div>
+                <div class="apres">
+                    <h3>Avec Axiome</h3>
+                    <p>Vous payez 20 €/h, et c'est tout. Le crédit d'impôt est déjà appliqué.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="contact" class="reservation-section">
-        <h2>Prêt à débloquer votre plein potentiel ?</h2>
-        <p class="reservation-intro">Visualisez nos créneaux disponibles et réservez la formule que vous avez choisie.</p>
-        
-        <div class="single-booking-card">
-            <h3>Le premier pas vers la réussite</h3>
-            <p>Sélectionnez simplement l'horaire qui vous convient le mieux. Le paiement se fera plus tard dans la réservation.</p>
-            <a href="contact.html" class="calendly-btn-large">Faire une demande de cours</a>
+    <!-- ==========================================================================
+         MÉTHODE
+         ========================================================================== -->
+    <section id="methode">
+        <div class="container">
+            <span class="eyebrow">Notre approche</span>
+            <h2>Plus que des exercices : une méthode</h2>
+            <p class="section-intro">L'école exige des résultats sans toujours enseigner comment y arriver. Beaucoup d'élèves perdent confiance non par manque de capacités, mais par manque d'organisation et de stratégie.</p>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="icon" aria-hidden="true">🧭</div>
+                    <h3>Méthode et organisation</h3>
+                    <p>Fiches méthodes, planning de révisions, exercices types : les outils qui nous ont fait réussir en école d'ingénieurs.</p>
+                </div>
+                <div class="feature">
+                    <div class="icon" aria-hidden="true">🎯</div>
+                    <h3>Objectifs ciblés</h3>
+                    <p>Combler des lacunes, préparer le Brevet ou le Bac, viser la mention en spécialité maths ou physique-chimie.</p>
+                </div>
+                <div class="feature">
+                    <div class="icon" aria-hidden="true">🚀</div>
+                    <h3>Vers l'autonomie</h3>
+                    <p>Notre but n'est pas que votre enfant ait besoin de nous à vie, mais qu'il sache travailler seul et avec confiance.</p>
+                </div>
+            </div>
+
+            <p class="vision">Après 3 ans de cours à domicile, nous avons aussi lancé des <strong>mini-classes en visio</strong> : on maîtrise vraiment une notion quand on sait l'expliquer à ses camarades.</p>
         </div>
     </section>
 
-<section id="contact" class="reservation-section">
-
-
-
     <!-- ==========================================================================
-         PIED DE PAGE (FOOTER)
+         TARIFS
          ========================================================================== -->
-    <footer class="site-footer">
-        <div class="footer-container">
-            
-            <!-- Colonne Navigation -->
-            <div class="footer-col">
-                <h4>Navigation</h4>
+    <section class="tarifs" id="tarifs">
+        <div class="container">
+            <span class="eyebrow">Formules & tarifs</span>
+            <h2>Un accompagnement adapté à chaque élève</h2>
+            <p class="section-intro">Pour consolider les bases ou viser l'excellence au Brevet et au Bac, choisissez la formule qui correspond à votre enfant.</p>
+
+            <div class="plans">
+                <article class="plan phare">
+                    <span class="badge">Le plus demandé</span>
+                    <h3>Cours individuel</h3>
+                    <p class="desc">À domicile ou en visio, ponctuel ou régulier.</p>
+                    <div class="prix"><span class="prix-old">40 €</span>20 €<small> /h</small></div>
+                    <p class="sous-prix">À domicile, après avance immédiate. En visio : 20 €/h.</p>
+                    <ul>
+                        <li>Programme ciblé : collège, Brevet, Première, Terminale</li>
+                        <li>Maths, spécialité maths, physique-chimie</li>
+                        <li>Récapitulatif mensuel des séances</li>
+                        <li>Sans engagement</li>
+                    </ul>
+                    <a href="contact.html?formule=individuel" class="btn btn-primary">Demander un cours</a>
+                </article>
+
+                <article class="plan">
+                    <h3>Classes visio</h3>
+                    <p class="desc">6 élèves maximum, 2 h de cours par semaine.</p>
+                    <div class="prix">135 €<small> /mois</small></div>
+                    <p class="sous-prix">soit moins de 17 €/h</p>
+                    <table>
+                        <tr><td>Annuel, jusqu'à l'examen</td><td>135 €/mois</td></tr>
+                        <tr><td>Trimestriel, 3 mois</td><td>145 €/mois</td></tr>
+                        <tr><td>Mensuel, sans engagement</td><td>155 €/mois</td></tr>
+                    </table>
+                    <ul>
+                        <li>Fiches méthodes et replays inclus</li>
+                        <li>Groupe d'entraide WhatsApp</li>
+                    </ul>
+                    <a href="contact.html?formule=classe-visio" class="btn btn-ghost">Rejoindre une classe</a>
+                </article>
+
+                <article class="plan">
+                    <h3>Stages intensifs</h3>
+                    <p class="desc">Pendant les vacances scolaires.</p>
+                    <div class="prix">Sur mesure</div>
+                    <p class="sous-prix">À partir de 8 h par semaine</p>
+                    <ul>
+                        <li>À domicile ou en visio</li>
+                        <li>En solo ou en petit groupe</li>
+                        <li>Remise à niveau ou préparation intensive au Bac</li>
+                    </ul>
+                    <a href="contact.html?formule=stage" class="btn btn-ghost">Demander un devis</a>
+                </article>
+            </div>
+
+            <div class="bonus">
+                <h3>Inclus avec un abonnement aux classes visio</h3>
                 <ul>
-                    <li><a href="#accueil">Accueil</a></li>
-                    <li><a href="#qui-sommes-nous">Qui sommes-nous ?</a></li>
-                    <li><a href="#tarifs">Nos formules et tarifs</a></li>
-                    <li><a href="#fiches">Les fiches de révisions</a></li>
-                    <li><a href="partenaires.html">Nos partenaires</a></li>
+                    <li>Des fiches méthodes sur les exercices types de maths et de physique</li>
+                    <li>Un groupe WhatsApp avec Victor, Nathan et les élèves pour se débloquer à tout moment</li>
+                    <li>Les replays de toutes les séances</li>
                 </ul>
             </div>
-
-            <div class="footer-col">
-                <h4>Informations Légales</h4>
-                <ul>
-                    <li><a href="mentions_legales.html">Mentions Légales</a></li>
-                    <li><a href="politique_confidentialite.html">Politique de Confidentialité</a></li>
-                    <li><a href="cgu.html">Conditions Générales (CGU & CGV)</a></li>
-                </ul>
-            </div>
-
-            <!-- Colonne Contact & Réseaux -->
-            <div class="footer-col">
-                <h4>Nous contacter</h4>
-                <ul class="social-links">
-                    <li>
-                        <a href="mailto:contact@axiome-cours.fr">
-                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-                            contact@axiome-cours.fr
-                        </a>
-                    </li>
-            <!-- Numéro de Victor -->
-                    <li>
-                        <a href="tel:+33600000000">
-                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                            Victor : 07 68 36 04 22
-                        </a>
-                    </li>
-
-            <!-- Numéro de Nathan -->
-                    <li>
-                        <a href="tel:+33600000000">
-                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                            Nathan : 06 95 88 48 18
-                        </a>
-                    </li>
-
-                <!-- <li>
-                        <a href="https://instagram.com/ton_compte" target="_blank">
-                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                            Instagram
-                        </a>
-                    </li> 
-                    <li>
-                        <a href="https://tiktok.com/@ton_compte" target="_blank">
-                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
-                            TikTok
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://youtube.com/@ton_compte" target="_blank">
-                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M21.582,6.186c-0.23-0.86-0.908-1.538-1.768-1.768C18.254,4,12,4,12,4S5.746,4,4.186,4.418c-0.86,0.23-1.538,0.908-1.768,1.768C2,7.746,2,12,2,12s0,4.254,0.418,5.814c0.23,0.86,0.908,1.538,1.768,1.768C5.746,20,12,20,12,20s6.254,0,7.814-0.418c0.861-0.23,1.538-0.908,1.768-1.768C22,16.254,22,12,22,12S22,7.746,21.582,6.186z M10,15.464V8.536L16,12L10,15.464z"/></svg>
-                            YouTube
-                        </a>
-                    </li>--> 
-                    
-                </ul>
-            </div>    
+            <p class="petit">Tarifs des cours à domicile après avance immédiate du crédit d'impôt de 50 %, dans la limite des plafonds en vigueur.</p>
         </div>
+    </section>
 
-        <!-- Copyright -->
-        <div class="footer-bottom">
-            <a href="#accueil" class="footer-logo">AXIOME</a>
-            <p>&copy; 2026 Axiome. Tous droits réservés.</p>
+    <!-- ==========================================================================
+         ÉQUIPE
+         ========================================================================== -->
+    <section id="equipe">
+        <div class="container">
+            <span class="eyebrow">Qui sommes-nous ?</span>
+            <h2>Deux étudiants ingénieurs à vos côtés</h2>
+            <p class="section-intro">Nous enseignons les sciences à domicile depuis 3 ans. Nous sommes assez proches en âge de nos élèves pour les comprendre, et assez exigeants pour les faire progresser.</p>
+
+            <div class="team">
+                <div class="member">
+                    <picture>
+                        <source srcset="image/victor.webp" type="image/webp">
+                        <img src="image/victor.jpg" alt="Victor, co-fondateur d'Axiome" width="120" height="120">
+                    </picture>
+                    <div>
+                        <h3>Victor</h3>
+                        <p class="role">Co-fondateur, étudiant ingénieur</p>
+                        <p>Passionné par les sciences et le sport, j'aide les élèves à structurer leur méthode de travail. Je suis convaincu que la réussite est avant tout une question d'organisation et de rigueur.</p>
+                    </div>
+                </div>
+                <div class="member">
+                    <picture>
+                        <source srcset="image/nathan.webp" type="image/webp">
+                        <img src="image/nathan.jpg" alt="Nathan, co-fondateur d'Axiome" width="120" height="120">
+                    </picture>
+                    <div>
+                        <h3>Nathan</h3>
+                        <p class="role">Co-fondateur, étudiant ingénieur</p>
+                        <p>Chef scout auprès des 14-17 ans, je connais bien cette génération. Si votre enfant est fâché avec les maths ou démotivé, c'est souvent qu'il n'a pas encore trouvé l'approche qui lui correspond.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         AVIS
+         ========================================================================== -->
+    <section class="avis" id="avis">
+        <div class="container">
+            <h2>Ils ont franchi le cap</h2>
+            <p class="section-intro">Les retours de nos élèves et de leurs parents après plusieurs séances.</p>
+
+            <div class="avis-grid">
+                <figure class="avis-card">
+                    <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+                    <blockquote>« Je suis vraiment très satisfaite de la façon dont Victor fonctionne. Les cours sont toujours très agréables, les explications sont claires et, même quand je ne comprenais pas, il s'adaptait et expliquait différemment jusqu'à ce que je comprenne ! Il est super patient et à l'écoute, ce qui m'a beaucoup aidée à progresser. »</blockquote>
+                    <figcaption><strong>Louna</strong><span>Élève en Première</span></figcaption>
+                </figure>
+                <figure class="avis-card">
+                    <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+                    <blockquote>« Nathan est un super prof, très sympa et à l'écoute. Il explique vraiment bien, avec des mots simples que je comprends, ce qui m'a beaucoup aidé en maths. J'étais beaucoup moins stressé avant les contrôles : ma moyenne est passée de 13 à 15,5. Je recommande vraiment ! »</blockquote>
+                    <figcaption><strong>Matys</strong><span>Élève de Terminale</span></figcaption>
+                </figure>
+                <figure class="avis-card">
+                    <div class="stars" aria-label="4,5 étoiles sur 5">★★★★<span class="half-star">★</span></div>
+                    <blockquote>« Anna a une moyenne de 11 en spé maths et je trouve que c'est un très bon résultat vu le niveau et l'exigence de la matière. Elle s'est toujours sentie très à l'aise avec Victor : il est bienveillant, à l'écoute et sait s'adapter à ses élèves, ce qui est vraiment appréciable ! »</blockquote>
+                    <figcaption><strong>Géraldine, maman d'Anna</strong><span>Élève en Première</span></figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         ZONE D'INTERVENTION
+         ========================================================================== -->
+    <section class="zone" id="zone">
+        <div class="container">
+            <div>
+                <span class="eyebrow">Où intervenons-nous ?</span>
+                <h2>Cours à domicile en Alsace et dans le Jura</h2>
+                <p>Victor se déplace à Strasbourg, dans le Kochersberg et autour de Brumath ; Nathan à Strasbourg, dans le Jura et à Besançon. Vous habitez plus loin ? Les cours en visio sont possibles partout en France.</p>
+                <ul class="villes">
+                    <li>Strasbourg</li>
+                    <li>Schiltigheim</li>
+                    <li>Bischheim</li>
+                    <li>Hœnheim</li>
+                    <li>Truchtersheim</li>
+                    <li>Berstett</li>
+                    <li>Kochersberg</li>
+                    <li>Brumath et alentours</li>
+                    <li>Lons-le-Saunier</li>
+                    <li>Jura</li>
+                    <li>Besançon</li>
+                    <li>Visio : toute la France</li>
+                </ul>
+            </div>
+            <div class="zone-box">
+                <h3>Matières et niveaux</h3>
+                <p><strong>Mathématiques</strong> : du collège à la Terminale, spécialité maths comprise.</p>
+                <p><strong>Physique-chimie</strong> : du collège à la Terminale.</p>
+                <p><strong>Examens</strong> : Brevet des collèges et épreuves du Bac.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         FAQ
+         ========================================================================== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2>Questions fréquentes</h2>
+            <p class="section-intro">Vous avez une autre question ? Écrivez-nous, on répond vite.</p>
+            <div class="faq-list">
+                <details>
+                    <summary>Comment fonctionne l'avance immédiate du crédit d'impôt ?</summary>
+                    <p>L'État vous verse tout de suite votre crédit d'impôt de 50 % : vous ne payez que la moitié du cours, sans avancer les frais ni attendre votre déclaration d'impôts. Nous vous inscrivons auprès de l'Urssaf, vous activez votre compte une seule fois, puis vous validez chaque mois la demande de paiement en ligne.</p>
+                </details>
+                <details>
+                    <summary>Quels niveaux et quelles matières enseignez-vous ?</summary>
+                    <p>Les mathématiques et la physique-chimie, du collège à la Terminale : préparation du Brevet, du Bac, spécialité maths et physique-chimie, remise à niveau ou approfondissement.</p>
+                </details>
+                <details>
+                    <summary>Dans quelles villes donnez-vous des cours à domicile ?</summary>
+                    <p>En Alsace : à Strasbourg, dans l'Eurométropole, dans le Kochersberg (Truchtersheim, Berstett…) et autour de Brumath. En Franche-Comté : dans le Jura (Lons-le-Saunier et alentours) et à Besançon. Les cours en visio sont possibles partout en France.</p>
+                </details>
+                <details>
+                    <summary>Y a-t-il un engagement ?</summary>
+                    <p>Non pour les cours individuels : ponctuels ou réguliers, vous choisissez. Pour les classes visio, une formule mensuelle sans engagement existe aussi.</p>
+                </details>
+                <details>
+                    <summary>Comment se passe le premier contact ?</summary>
+                    <p>Vous nous écrivez par le formulaire, par WhatsApp ou par téléphone. Nous vous rappelons pour faire le point sur les besoins de votre enfant et fixer un premier créneau.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         CONTACT
+         ========================================================================== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Prêt à débloquer son plein potentiel ?</h2>
+            <p class="section-intro">Dites-nous en deux minutes ce dont votre enfant a besoin. Nous vous recontactons sous 24 h pour fixer un premier créneau.</p>
+            <div class="contact-ctas">
+                <a href="contact.html" class="btn btn-primary">Faire une demande de cours</a>
+                <a href="https://wa.me/33768360422?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20les%20cours%20Axiome." class="btn btn-whatsapp" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+            </div>
+            <div class="contact-cards">
+                <a href="tel:+33768360422"><span>Victor</span>07 68 36 04 22</a>
+                <a href="tel:+33695884818"><span>Nathan</span>06 95 88 48 18</a>
+                <a href="mailto:contact@axiome-cours.fr"><span>E-mail</span>contact@axiome-cours.fr</a>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- ==========================================================================
+         FOOTER
+         ========================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#accueil" class="logo">AXIOME</a>
+                    <p>Cours particuliers de maths et physique à domicile à Strasbourg, dans le Kochersberg, autour de Brumath, dans le Jura et à Besançon, et en visio dans toute la France.</p>
+                </div>
+                <div>
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="#avance-immediate">Avance immédiate</a></li>
+                        <li><a href="#tarifs">Formules et tarifs</a></li>
+                        <li><a href="#equipe">Qui sommes-nous ?</a></li>
+                        <li><a href="contact.html">Demander un cours</a></li>
+                        <li><a href="partenaires.html">Nos partenaires</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Informations légales</h3>
+                    <ul>
+                        <li><a href="mentions_legales.html">Mentions légales</a></li>
+                        <li><a href="politique_confidentialite.html">Politique de confidentialité</a></li>
+                        <li><a href="cgu.html">Conditions générales (CGU & CGV)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 Axiome. Tous droits réservés.</div>
         </div>
     </footer>
-    <!-- ==========================================================================
-         SCRIPTS JAVASCRIPT
-         ========================================================================== -->
+
+    <!-- Barre d'action fixe sur mobile -->
+    <div class="mobile-bar">
+        <a href="tel:+33768360422" class="btn btn-ghost">Appeler</a>
+        <a href="contact.html" class="btn btn-primary">Demander un cours</a>
+    </div>
+
     <script>
-        // --- 1. Gestion du Carrousel des Tarifs ---
-        const prevBtn = document.querySelector('.prev-btn');
-        const nextBtn = document.querySelector('.next-btn');
-        const cards = document.querySelectorAll('.tarif-card');
-
-        // L'ordre initial des positions (Gauche, Centre, Droite)
-        let positions = ['left', 'active', 'right'];
-
-        function updateCarousel() {
-            cards.forEach((card, index) => {
-                card.className = 'tarif-card ' + positions[index];
-            });
-        }
-
-        // Clic sur la flèche de droite 
-        nextBtn.addEventListener('click', () => {
-            positions.unshift(positions.pop()); // Astuce : rotation d'array
-            updateCarousel();
-        });
-
-        // Clic sur la flèche de gauche 
-        prevBtn.addEventListener('click', () => {
-            positions.push(positions.shift()); // Astuce : rotation d'array inverse
-            updateCarousel();
-        });
-
-        // Clic direct sur les cartes en arrière-plan
-        cards.forEach((card) => {
-            card.addEventListener('click', function() {
-                if (this.classList.contains('right')) {
-                    nextBtn.click();
-                } else if (this.classList.contains('left')) {
-                    prevBtn.click();
-                }
-            });
-        });
-
-        // --- 2. Animation du bandeau et du logo au défilement ---
+        // Ombre de la barre au défilement
         const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 20), { passive: true });
 
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                navbar.classList.add('scrolled'); // Ajoute l'effet si on descend
-            } else {
-                navbar.classList.remove('scrolled'); // Retire l'effet si on remonte
-            }
-        });
-        // --- 3. Gestion du Menu Hamburger sur Mobile ---
+        // Menu mobile
         const hamburger = document.getElementById('hamburger');
         const navMenu = document.getElementById('nav-menu');
-        const navLinks = document.querySelectorAll('#nav-menu li a');
-
-        // Ouvrir/Fermer le menu au clic sur le bouton Hamburger
         hamburger.addEventListener('click', () => {
-            hamburger.classList.toggle('active');
-            navMenu.classList.toggle('active');
+            const open = navMenu.classList.toggle('open');
+            hamburger.setAttribute('aria-expanded', open);
+            hamburger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
         });
-
-        // Fermer le menu automatiquement quand l'utilisateur clique sur un lien
-        navLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                hamburger.classList.remove('active');
-                navMenu.classList.remove('active');
-            });
-        });
+        navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+            navMenu.classList.remove('open');
+            hamburger.setAttribute('aria-expanded', 'false');
+        }));
     </script>
 </body>
 </html>
