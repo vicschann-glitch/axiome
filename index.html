@@ -25,7 +25,8 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 
     <!-- Données structurées : aident Google (et les IA) à comprendre qui vous êtes et où vous intervenez -->
     <script type="application/ld+json">
@@ -88,6 +89,7 @@
     </script>
 
     <style>
+        @font-face { font-family: 'Poppins Fallback'; src: local('Arial'); size-adjust: 112.5%; ascent-override: 93%; descent-override: 31%; line-gap-override: 8.8%; }
         /* ==========================================================================
            0. VARIABLES & BASE
            ========================================================================== */
@@ -109,7 +111,7 @@
         *, *::before, *::after { box-sizing: border-box; }
         html { scroll-behavior: smooth; scroll-padding-top: 80px; }
         body {
-            font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            font-family: 'Poppins', 'Poppins Fallback', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
             margin: 0; color: var(--texte); line-height: 1.6; background: #fff;
             -webkit-font-smoothing: antialiased;
         }
@@ -188,7 +190,7 @@
         }
         .price-card .tag { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--nuit); color: #fff; padding: 6px 16px; border-radius: 999px; font-size: .8rem; font-weight: 600; white-space: nowrap; }
         .price-card .label { color: var(--gris); font-weight: 500; margin: 8px 0 4px; }
-        .price-card .old { font-size: 1.4rem; color: #94a3b8; text-decoration: line-through; margin-right: 10px; }
+        .price-card .old { font-size: 1.4rem; color: #64748b; text-decoration: line-through; margin-right: 10px; }
         .price-card .new { font-size: 3.4rem; font-weight: 800; color: var(--nuit); }
         .price-card .new small { font-size: 1.2rem; font-weight: 600; }
         .price-card .explain { background: #ecfdf5; color: #065f46; border-radius: 12px; padding: 14px; font-size: .95rem; margin: 18px 0 0; }
@@ -243,7 +245,7 @@
         .plan .desc { color: var(--gris); font-size: .95rem; margin: 0 0 20px; }
         .plan .prix { font-size: 2.3rem; font-weight: 800; color: var(--nuit); line-height: 1.1; }
         .plan .prix small { font-size: 1rem; font-weight: 500; color: var(--gris); }
-        .plan .prix-old { color: #94a3b8; text-decoration: line-through; font-size: 1.1rem; margin-right: 6px; font-weight: 500; }
+        .plan .prix-old { color: #64748b; text-decoration: line-through; font-size: 1.1rem; margin-right: 6px; font-weight: 500; }
         .plan .sous-prix { font-size: .9rem; color: var(--gris); margin: 6px 0 22px; }
         .plan ul { list-style: none; padding: 0; margin: 0 0 28px; flex: 1; }
         .plan li { padding: 7px 0 7px 28px; position: relative; font-size: .97rem; }
@@ -332,7 +334,7 @@
         .footer a { text-decoration: none; color: #94a3b8; }
         .footer a:hover { color: var(--ciel); }
         .footer .logo { display: inline-block; margin-bottom: 10px; }
-        .footer-bottom { border-top: 1px solid var(--nuit-2); padding-top: 24px; text-align: center; font-size: .85rem; color: #64748b; }
+        .footer-bottom { border-top: 1px solid var(--nuit-2); padding-top: 24px; text-align: center; font-size: .85rem; color: #94a3b8; }
 
         /* Barre d'action fixe sur mobile */
         .mobile-bar { display: none; }
@@ -762,6 +764,9 @@
                         <li><a href="automatismes-epreuve-anticipee-maths.html">Automatismes de l'épreuve anticipée</a></li>
                         <li><a href="prix-cours-particuliers-strasbourg.html">Prix d'un cours à Strasbourg</a></li>
                         <li><a href="enfant-difficulte-maths-que-faire.html">Enfant en difficulté en maths</a></li>
+                        <li><a href="specialite-maths-terminale-expertes-complementaires.html">Spé maths ou maths complémentaires ?</a></li>
+                        <li><a href="reviser-controle-maths-methode.html">Réviser un contrôle de maths</a></li>
+                        <li><a href="reussir-seconde-maths.html">Réussir la Seconde en maths</a></li>
                     </ul>
                 </div>
                 <div>

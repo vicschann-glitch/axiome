@@ -15,11 +15,13 @@
     <meta name="theme-color" content="#0f172a">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
     <style>
+        @font-face { font-family: 'Poppins Fallback'; src: local('Arial'); size-adjust: 112.5%; ascent-override: 93%; descent-override: 31%; line-gap-override: 8.8%; }
         :root { --nuit: #0f172a; --bleu: #2563eb; --bleu-fonce: #1d4ed8; --gris: #64748b; --bord: #cbd5e1; --whatsapp: #25d366; }
         *, *::before, *::after { box-sizing: border-box; }
-        body { font-family: 'Poppins', system-ui, sans-serif; background: #f1f5f9; color: #334155; margin: 0; line-height: 1.6; }
+        body { font-family: 'Poppins', 'Poppins Fallback', system-ui, sans-serif; background: #f1f5f9; color: #334155; margin: 0; line-height: 1.6; }
         header { background: var(--nuit); height: 64px; display: flex; align-items: center; justify-content: center; }
         header a { color: #fff; font-size: 24px; font-weight: 800; letter-spacing: 4px; text-decoration: none; }
         .wrap { max-width: 980px; margin: 40px auto; padding: 0 20px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 28px; align-items: start; }

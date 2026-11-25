@@ -1,3 +1,4 @@
+@font-face { font-family: 'Poppins Fallback'; src: local('Arial'); size-adjust: 112.5%; ascent-override: 93%; descent-override: 31%; line-gap-override: 8.8%; }
 /* Styles communs des pages de contenu Axiome (zones, matières, examens) */
 :root {
     --nuit: #0f172a; --nuit-2: #1e293b; --nuit-3: #0b1120;
@@ -7,7 +8,7 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; margin: 0; color: var(--texte); line-height: 1.7; background: #fff; -webkit-font-smoothing: antialiased; }
+body { font-family: 'Poppins', 'Poppins Fallback', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; margin: 0; color: var(--texte); line-height: 1.7; background: #fff; -webkit-font-smoothing: antialiased; }
 a { color: var(--bleu); }
 h1, h2, h3 { color: var(--nuit); line-height: 1.25; }
 .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
@@ -92,7 +93,7 @@ h1, h2, h3 { color: var(--nuit); line-height: 1.25; }
 .footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .footer a { color: #94a3b8; text-decoration: none; }
 .footer a:hover { color: var(--ciel); }
-.footer-bottom { border-top: 1px solid var(--nuit-2); padding-top: 20px; text-align: center; font-size: .82rem; color: #64748b; }
+.footer-bottom { border-top: 1px solid var(--nuit-2); padding-top: 20px; text-align: center; font-size: .82rem; color: #94a3b8; }
 
 /* Barre mobile */
 .mobile-bar { display: none; }
