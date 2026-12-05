@@ -95,6 +95,14 @@ h1, h2, h3 { color: var(--nuit); line-height: 1.25; }
 .footer a:hover { color: var(--ciel); }
 .footer-bottom { border-top: 1px solid var(--nuit-2); padding-top: 20px; text-align: center; font-size: .82rem; color: #94a3b8; }
 
+/* GEO : résumé et signature */
+.essentiel { background: #eff6ff; border-left: 4px solid var(--bleu); border-radius: 10px; padding: 18px 22px; margin: 0 0 18px; }
+.essentiel h2 { font-size: 1.05rem; margin: 0 0 8px; }
+.essentiel ul { margin: 0; padding-left: 20px; }
+.essentiel li { margin: 4px 0; }
+.byline { font-size: .88rem; color: #475569; margin: 0 0 28px; }
+.byline a { color: inherit; }
+
 /* Barre mobile */
 .mobile-bar { display: none; }
 

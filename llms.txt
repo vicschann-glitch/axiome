@@ -27,3 +27,6 @@
 - [Qui sommes-nous](https://www.axiome-cours.fr/qui-sommes-nous.html)
 - [Conseils aux parents](https://www.axiome-cours.fr/conseils.html)
 - [Contact](https://www.axiome-cours.fr/contact.html): 07 68 36 04 22, contact@axiome-cours.fr
+
+## Optional
+- [Contenu complet du site en texte brut](https://www.axiome-cours.fr/llms-full.txt): toutes les pages, résumés et FAQ (mis à jour le 5 décembre 2026)
