@@ -12,11 +12,11 @@
     <meta property="og:url" content="https://www.axiome-cours.fr/contact.html">
     <link rel="icon" type="image/png" sizes="32x32" href="image/favicon-32.png">
     <link rel="apple-touch-icon" href="image/apple-touch-icon.png">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#1F3B33">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@400;600;700&family=Caveat:wght@700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@400;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet"></noscript>
     <style>
         @font-face { font-family: 'Poppins Fallback'; src: local('Arial'); size-adjust: 112.5%; ascent-override: 93%; descent-override: 31%; line-gap-override: 8.8%; }
         :root { --nuit: #0f172a; --bleu: #2563eb; --bleu-fonce: #1d4ed8; --gris: #64748b; --bord: #cbd5e1; --whatsapp: #25d366; }
@@ -61,6 +61,29 @@
             .card { padding: 26px 20px; }
             .row { grid-template-columns: 1fr; gap: 0; }
         }
+    
+        /* DA forêt et grès */
+        :root { --creme: #F3EDE2; --clair: #FBF8F2; --foret: #1F3B33; --foret-2: #2C4E44; --gres: #A3483D; --gres-fonce: #8A3B31; --peche: #EBC3A6; --texte-da: #2B2621; --gris-da: #5F574E; --filet: #DDD3C3; --nuit: #1F3B33; --bleu: #A3483D; --bleu-fonce: #8A3B31; --gris: #5F574E; --bord: #DDD3C3; }
+        body { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 1.0625rem; background: var(--creme); color: var(--texte-da); }
+        header { background: var(--foret); height: 68px; }
+        header a { font-family: 'Bitter', Georgia, serif; font-size: 1.45rem; font-weight: 700; letter-spacing: .1em; color: var(--clair); }
+        h1, aside h2 { font-family: 'Bitter', Georgia, serif; font-weight: 600; color: var(--foret); }
+        .card { background: var(--clair); border-radius: 4px; border-top: 4px solid var(--foret); box-shadow: 0 16px 32px -18px rgba(31,59,51,.35); }
+        .back { color: var(--gres); }
+        input[type=text], input[type=email], input[type=tel], select, textarea { border-radius: 4px; background: #fff; }
+        input:focus, select:focus, textarea:focus { box-shadow: 0 0 0 3px rgba(163,72,61,.18); }
+        .chips label { color: var(--texte-da); }
+        .chips label:has(input:checked) { background: #F6E4DA; }
+        button { border-radius: 4px; font-weight: 700; transition: background .2s, transform .15s, box-shadow .15s; }
+        button:hover { transform: translate(-2px, -2px); box-shadow: 0 8px 18px -8px rgba(31,59,51,.55); }
+        aside li::before { color: var(--gres); }
+        .price { position: relative; background: var(--foret); color: var(--sur-foret, #E9E3D6); border-radius: 4px; }
+        .price strong { color: var(--clair); font-family: 'Bitter', Georgia, serif; }
+        .direct a { border-radius: 4px; color: var(--foret); background: var(--clair); }
+        .direct a:hover { border-color: var(--gres); }
+        .direct .wa { background: transparent; border: 2px solid var(--foret); color: var(--foret); }
+        .direct .wa:hover { background: var(--foret); color: var(--clair); }
+        @media (prefers-reduced-motion: reduce) { button { transition: none; } button:hover { transform: none; } }
     </style>
 </head>
 <body>
