@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renoncer à une commande de fiches | Axiome</title>
+    <meta name="robots" content="noindex, follow">
+    <link rel="icon" type="image/png" sizes="32x32" href="image/favicon-32.png">
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@400;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; color: #333; line-height: 1.6; background-color: #f8fafc; padding: 20px; margin: 0; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 40px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        h1 { color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; font-size: 1.8rem; }
+        h2 { color: #0284c7; margin-top: 30px; font-size: 1.2rem; }
+        .back-btn { display: inline-block; margin-bottom: 20px; text-decoration: none; color: #0284c7; font-weight: 600; }
+        .back-btn:hover { text-decoration: underline; }
+    
+        /* DA forêt et grès */
+        :root { --creme: #F3EDE2; --clair: #FBF8F2; --foret: #1F3B33; --foret-2: #2C4E44; --gres: #A3483D; --gres-fonce: #8A3B31; --peche: #EBC3A6; --texte-da: #2B2621; --gris-da: #5F574E; --filet: #DDD3C3; }
+        body { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif !important; font-size: 1.0625rem; color: var(--texte-da) !important; background-color: var(--creme) !important; }
+        .container { background: var(--clair) !important; border-radius: 4px !important; border-top: 4px solid var(--foret); box-shadow: 0 16px 32px -18px rgba(31,59,51,.35) !important; }
+        h1, h2, h3 { font-family: 'Bitter', Georgia, serif !important; font-weight: 600; }
+        h1 { color: var(--foret) !important; border-bottom-color: var(--filet) !important; }
+        h2 { color: var(--gres) !important; }
+        a { color: var(--gres); }
+        .back-btn { color: var(--gres) !important; }
+    label{display:block;font-weight:600;margin:16px 0 4px}input{width:100%;box-sizing:border-box;padding:12px;border:1px solid #9A8F80;border-radius:4px;font:inherit;background:#fff}
+        button{margin:20px 12px 0 0;min-height:48px;padding:0 22px;border-radius:4px;border:2px solid var(--gres);background:var(--gres);color:#FBF8F2;font:700 1rem 'Source Sans 3',sans-serif;cursor:pointer}button.sec{background:transparent;color:var(--gres)}
+        input:focus-visible,button:focus-visible{outline:3px solid #1F3B33;outline-offset:2px}[hidden]{display:none!important}.erreur{color:#8A3B31;font-weight:600}
+        @media(max-width:600px){body{padding:10px!important}.container{padding:24px 18px!important}}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="/" class="back-btn">← Retour à l'accueil</a>
+        <h1>Renoncer à une commande de fiches</h1>
+        <form id="f" novalidate>
+            <div id="e1"><p>Vous avez 14 jours après la commande pour changer d'avis, sans donner de raison. Ce droit prend fin dès que vous téléchargez une première fiche, si vous avez demandé l'accès immédiat.</p>
+            <label for="nom">Nom et prénom</label><input id="nom" type="text" autocomplete="name" required>
+            <label for="num">Numéro de commande</label><input id="num" type="text" placeholder="ex. VS261223-A1B2C3" required>
+            <label for="mail">E-mail où recevoir l'accusé de réception</label><input id="mail" type="email" autocomplete="email" required>
+            <p class="erreur" id="er" role="alert" hidden></p><button type="button" id="suite">Renoncer au contrat</button></div>
+            <div id="e2" tabindex="-1" hidden><p id="recap"></p><p class="erreur" id="er2" role="alert" hidden></p><button type="submit" id="ok">Confirmer la rétractation</button><button type="button" class="sec" id="retour">Modifier</button></div>
+            <div id="e3" tabindex="-1" hidden><p id="fin"></p><p class="erreur" id="essai" hidden>Ceci est un aperçu du site : rien n'a été envoyé.</p><p>Un accusé de réception vous sera envoyé par e-mail. Si vous avez déjà payé, vous serez remboursé sur votre carte sous 14 jours au plus tard.</p></div>
+        </form>
+        <p>Vous pouvez aussi écrire à <a href="mailto:contact@axiome-cours.fr">contact@axiome-cours.fr</a>. Voir les <a href="cgu.html#fiches">conditions de vente des fiches</a>.</p>
+    </div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};function va(i){['e1','e2','e3'].forEach(function(x){$(x).hidden=x!==i});if(i!=='e1')$(i).focus()}
+function lit(){return{n:$('nom').value.trim(),c:$('num').value.trim().toUpperCase(),m:$('mail').value.trim()}}
+$('suite').onclick=function(){var d=lit(),b=!d.n?['nom','Indiquez votre nom.']:!d.c?['num','Indiquez le numéro de commande.']:!d.m||!$('mail').checkValidity()?['mail','Vérifiez votre adresse e-mail.']:null;$('er').hidden=!b;if(b){$('er').textContent=b[1];$(b[0]).focus();return}
+$('recap').textContent=d.n+', vous renoncez à la commande '+d.c+'. L’accusé de réception sera envoyé à '+d.m+'.';va('e2')};
+$('retour').onclick=function(){va('e1')};
+$('f').addEventListener('submit',function(ev){ev.preventDefault();if($('e2').hidden){$('suite').click();return}var d=lit(),q=new Date().toLocaleString('fr-FR',{dateStyle:'long',timeStyle:'short'}),reel=/(^|[.])axiome-cours[.]fr$/.test(location.hostname);
+function fin(){$('fin').textContent='Votre rétractation pour la commande '+d.c+' a été enregistrée le '+q+'.';$('essai').hidden=reel;va('e3')}
+if(!reel){fin();return}$('ok').disabled=true;
+fetch('https://formspree.io/f/mljerpdo',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'RÉTRACTATION FICHES '+d.c,'Nom':d.n,'Commande':d.c,email:d.m,'Déclaration':'Je renonce au contrat portant sur la commande '+d.c,'Date et heure':q})})
+.then(function(r){if(!r.ok)throw 0;fin()}).catch(function(){$('er2').textContent='La demande n’est pas partie. Réessayez, ou écrivez-nous à contact@axiome-cours.fr.';$('er2').hidden=false}).then(function(){$('ok').disabled=false})})})();
+</script>
+</body>
+</html>

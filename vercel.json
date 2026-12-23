@@ -1,5 +1,8 @@
 {
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true }
-  ]
+  ],
+  "functions": {
+    "api/fiche.js": { "includeFiles": "api/_fiches/**", "maxDuration": 60 }
+  }
 }
