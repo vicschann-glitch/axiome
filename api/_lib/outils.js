@@ -70,10 +70,16 @@ function fichiers(codes) {
   return res;
 }
 
+// Le nom exact est FICHES_CLE ; on accepte aussi ses variantes de frappe (FICHE_CLE, FICHES_CLES…).
+function cleFiches() {
+  const n = Object.keys(process.env).find((k) => /^FICHES?[_ -]?CLES?$/i.test(k) && process.env[k]);
+  return process.env.FICHES_CLE || (n ? process.env[n] : '');
+}
+
 function dechiffrer(buf) {
   // On accepte des espaces ou du texte collés par erreur autour de la clé.
-  const h = /[0-9a-f]{64}/i.exec(process.env.FICHES_CLE || '');
-  if (!h) throw new Error(process.env.FICHES_CLE ? 'FICHES_CLE incorrecte' : 'FICHES_CLE absente');
+  const h = /[0-9a-f]{64}/i.exec(cleFiches());
+  if (!h) throw new Error(cleFiches() ? 'FICHES_CLE incorrecte' : 'FICHES_CLE absente');
   const cle = Buffer.from(h[0], 'hex');
   const d = crypto.createDecipheriv('aes-256-gcm', cle, buf.subarray(0, 12));
   d.setAuthTag(buf.subarray(12, 28));
