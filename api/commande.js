@@ -1,12 +1,14 @@
 const crypto = require('crypto');
-const { VENDEURS, estTest, actifs, racine, stripe, lignes } = require('./_lib/outils.js');
+const { VENDEURS, estTest, actifs, racine, stripe, lignes, verifier } = require('./_lib/outils.js');
 
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   // GET : quels comptes Stripe sont branchés ? Un compte en mode test n'apparaît qu'avec ?essai=1.
   if (req.method === 'GET') {
     const essai = /[?&]essai=1/.test(req.url);
-    return res.status(200).json({ vendeurs: actifs().filter((v) => essai || !estTest(v)) });
+    const etat = verifier();
+    const vendeurs = etat === true ? actifs().filter((v) => essai || !estTest(v)) : [];
+    return res.status(200).json(essai ? { vendeurs, fiches: etat === true ? 'ok' : etat } : { vendeurs });
   }
   if (req.method !== 'POST') return res.status(405).json({ erreur: 'Méthode non autorisée.' });
   try {
@@ -21,7 +23,7 @@ module.exports = async (req, res) => {
     if (!l) return res.status(400).json({ erreur: 'Votre sélection n’est pas valable. Rechargez la page.' });
     if (!nom || email.length > 200 || !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(email)) return res.status(400).json({ erreur: 'Vérifiez votre nom et votre adresse e-mail.' });
     if (b.cgv !== true || b.immediat !== true) return res.status(400).json({ erreur: 'Les deux cases sont à cocher.' });
-    if (!v) return res.status(503).json({ erreur: 'La vente n’est pas encore ouverte.' });
+    if (!v || verifier() !== true) return res.status(503).json({ erreur: 'La vente n’est pas encore ouverte.' });
     const total = l.reduce((s, x) => s + x.prix, 0);
     if (total !== b.total) return res.status(409).json({ erreur: 'Le prix a changé. Rechargez la page.' });
 

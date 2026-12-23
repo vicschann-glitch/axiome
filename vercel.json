@@ -3,6 +3,7 @@
     { "source": "/index.html", "destination": "/", "permanent": true }
   ],
   "functions": {
+    "api/commande.js": { "includeFiles": "api/_fiches/1M-2.bin" },
     "api/fiche.js": { "includeFiles": "api/_fiches/**", "maxDuration": 60 }
   }
 }

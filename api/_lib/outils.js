@@ -1,4 +1,6 @@
 const crypto = require('crypto');
+const fs = require('fs');
+const path = require('path');
 const { CHAPITRE, PACKS } = require('./catalogue.js');
 
 const VENDEURS = {
@@ -69,11 +71,23 @@ function fichiers(codes) {
 }
 
 function dechiffrer(buf) {
-  const cle = Buffer.from(process.env.FICHES_CLE || '', 'hex');
-  if (cle.length !== 32) throw new Error('FICHES_CLE manquante ou incorrecte');
+  // On accepte des espaces ou du texte collés par erreur autour de la clé.
+  const h = /[0-9a-f]{64}/i.exec(process.env.FICHES_CLE || '');
+  if (!h) throw new Error(process.env.FICHES_CLE ? 'FICHES_CLE incorrecte' : 'FICHES_CLE absente');
+  const cle = Buffer.from(h[0], 'hex');
   const d = crypto.createDecipheriv('aes-256-gcm', cle, buf.subarray(0, 12));
   d.setAuthTag(buf.subarray(12, 28));
   return Buffer.concat([d.update(buf.subarray(28)), d.final()]);
 }
 
-module.exports = { VENDEURS, estTest, actifs, racine, stripe, lignes, fichiers, dechiffrer };
+const lireFiche = (code) => dechiffrer(fs.readFileSync(path.join(process.cwd(), 'api', '_fiches', code + '.bin')));
+
+// Les fiches peuvent-elles être livrées ? Sinon, la vente reste fermée.
+let pret = null;
+function verifier() {
+  if (pret === true) return true;
+  try { lireFiche('1M-2'); pret = true; } catch (e) { pret = e.message; console.error('fiches', e.message); }
+  return pret;
+}
+
+module.exports = { lireFiche, verifier, VENDEURS, estTest, actifs, racine, stripe, lignes, fichiers, dechiffrer };

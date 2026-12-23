@@ -1,7 +1,5 @@
-const fs = require('fs');
-const path = require('path');
 const { PDFDocument, StandardFonts, rgb, degrees } = require('./_lib/pdf-lib.js');
-const { VENDEURS, estTest, actifs, stripe, lignes, fichiers, dechiffrer } = require('./_lib/outils.js');
+const { VENDEURS, estTest, actifs, stripe, lignes, fichiers, lireFiche } = require('./_lib/outils.js');
 
 const JOURS = 90;
 const FOIS = 3;
@@ -96,9 +94,10 @@ module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'private, no-store');
   res.setHeader('X-Robots-Tag', 'noindex');
   if (req.method !== 'GET') return res.status(405).json({ erreur: 'Méthode non autorisée.' });
+  let v;
   try {
     const q = new URL(req.url, 'http://x').searchParams;
-    const v = q.get('v');
+    v = q.get('v');
     if (!actifs().includes(v)) return res.status(404).json({ erreur: 'Commande introuvable.' });
     let pi;
     try { pi = await paiement(v, q); } catch (e) { if (e.statut !== 404) throw e; }
@@ -116,7 +115,7 @@ module.exports = async (req, res) => {
     if (!fiche) return res.status(404).json({ erreur: 'Cette fiche ne fait pas partie de la commande.' });
     const n = parseInt(m.telechargements || '0', 10);
     if (n >= liste.length * FOIS) return res.status(429).json({ erreur: 'Le nombre de téléchargements est atteint. Écrivez-nous à contact@axiome-cours.fr.' });
-    const brut = dechiffrer(fs.readFileSync(path.join(process.cwd(), 'api', '_fiches', f + '.bin')));
+    const brut = lireFiche(f);
     const pdf = await marquer(brut, m, estTest(v));
     const maj = { 'metadata[telechargements]': String(n + 1) };
     if (!m.premier_telechargement) maj['metadata[premier_telechargement]'] = new Date().toISOString();
@@ -124,6 +123,8 @@ module.exports = async (req, res) => {
     return envoyer(res, pdf, f.split('-')[1] + ' ' + fiche.titre);
   } catch (e) {
     console.error('fiche', e.message);
-    return res.status(502).json({ erreur: 'Le téléchargement n’a pas marché. Réessayez dans un instant.' });
+    // En mode test seulement, on affiche la cause pour pouvoir la corriger.
+    const detail = v && actifs().includes(v) && estTest(v) ? ' Détail (mode test) : ' + String(e.message).replace(/(sk|rk)_\w+/g, 'clé') : '';
+    return res.status(502).json({ erreur: 'Le téléchargement n’a pas marché. Réessayez dans un instant.' + detail });
   }
 };
